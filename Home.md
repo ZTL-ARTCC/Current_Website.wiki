@@ -9,7 +9,7 @@
 We're excited that you're looking to contribute! There are a few ways that you can contribute, however we are not allowing public pull requests at this time.
 
 ### Bugs
-If you have found a bug, please either email someone on the web team or open an issue under the [issues page](https://github.com/ZTL-ARTCC/Current_Website/issues). Please include any information you can about the bug including what happened, any errors you saw on the page, and how to recreate the problem. If we have additional questions, we will be in contact (feel free to include contact information however be aware that this is public. We will remove any included contact information after we have gotten into contact with you).
+If you have found a bug, please either email someone on the web team, make a post in the "web-bugs" Discord channel, or open an issue under the [issues page](https://github.com/ZTL-ARTCC/Current_Website/issues). Please include any information you can about the bug including what happened, any errors you saw on the page, and how to recreate the problem. If we have additional questions, we will be in contact (feel free to include contact information however be aware that this is public. We will remove any included contact information after we have gotten into contact with you).
 
 ### Vulnerabilities
 If you believe you have found a vulnerability on the website, _DO NOT_ open an issue. Please email the web team directly with any applicable details.
