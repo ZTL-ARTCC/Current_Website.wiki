@@ -1,6 +1,6 @@
 # 09/19/2022 Deploy Log - BLOCKED
 
-**Block Reason**
+**Block Reason**  
 No stories to deploy.
 
 **Stories Deployed**
