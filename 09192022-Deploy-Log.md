@@ -1,10 +1,11 @@
-# 09/19/2022 Deploy Log - BLOCKED
+# 09/19/2022 Deploy Log
 _Deploy Tag:_
 
-**Block Reason**  
-No stories to deploy.
+<!--**Block Reason**  
+No stories to deploy.-->
 
-**Stories Deployed**
+**Stories Deployed**  
+NOISS - [Current_Website#179](https://github.com/ZTL-ARTCC/Current_Website/pull/179)  
 
 **Deploy Notes**
 
@@ -13,4 +14,4 @@ No stories to deploy.
 * Updated new visitor email template
 
 **Bug Fixes in Deploy**
-* Fixed seeding directory structure
+* Corrected training ticket email time zone to display as eastern time instead of zulu time
