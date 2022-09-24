@@ -14,10 +14,12 @@ No stories to deploy.-->
 | [#172](https://github.com/ZTL-ARTCC/Current_Website/issues/172) | [#178](https://github.com/ZTL-ARTCC/Current_Website/pull/178) |
 | [#171](https://github.com/ZTL-ARTCC/Current_Website/issues/171) | [#176](https://github.com/ZTL-ARTCC/Current_Website/pull/176) |
 | [#170](https://github.com/ZTL-ARTCC/Current_Website/issues/170) | [#180](https://github.com/ZTL-ARTCC/Current_Website/pull/180) |
+| NOISS | [#182](https://github.com/ZTL-ARTCC/Current_Website/pull/182) |
 
 **Deploy Notes**
 * Updates node, npm, and JavaScript dependencies
 * Adds GitHub Actions workflows
+* In all live environments, "debug" should be set to false
 
 **New Features in Deploy**
 * Add issues templates
