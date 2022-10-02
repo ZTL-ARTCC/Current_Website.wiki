@@ -8,6 +8,7 @@ No stories to deploy-->
 | Story        | PR        |
 | ------------ | --------- |
 | [#184](https://github.com/ZTL-ARTCC/Current_Website/issues/184 ) | [#185](https://github.com/ZTL-ARTCC/Current_Website/pull/185) |
+| [#181](https://github.com/ZTL-ARTCC/Current_Website/issues/181) | [#183](https://github.com/ZTL-ARTCC/Current_Website/pull/183) |
 
 **Deploy Notes**
 * Generate report of all duplicate initials
@@ -15,4 +16,5 @@ No stories to deploy-->
 **New Features in Deploy**
 
 **Bug Fixes in Deploy**
-* Fixes duplicate controller initial assignment
+* Duplicate controller initial assignment
+* Training ticket display error when controller no longer on the roster with no past tickets
