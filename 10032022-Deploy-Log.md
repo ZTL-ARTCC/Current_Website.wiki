@@ -7,10 +7,11 @@ No stories to deploy
 **Stories Deployed**
 | Story        | PR        |
 | ------------ | --------- |
-| #StoryNumber | #PRNumber |
+| None | #184 |
 
 **Deploy Notes**
 
 **New Features in Deploy**
 
 **Bug Fixes in Deploy**
+* Fixes duplicate controller initial assignment
