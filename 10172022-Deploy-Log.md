@@ -9,7 +9,7 @@ No stories to deploy.
 **Stories Deployed**
 | Story        | PR        |
 | ------------ | --------- |
-| [#188}(https://github.com/ZTL-ARTCC/Current_Website/issues/188) | [#189](https://github.com/ZTL-ARTCC/Current_Website/pull/189) |
+| [#188](https://github.com/ZTL-ARTCC/Current_Website/issues/188) | [#189](https://github.com/ZTL-ARTCC/Current_Website/pull/189) |
 
 **Deploy Notes**
 
