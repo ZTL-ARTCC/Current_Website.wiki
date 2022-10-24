@@ -1,15 +1,16 @@
-# 10/24/2022 Deploy Log - BLOCKED
+# 10/24/2022 Deploy Log
 _Deploy Tag:_ 
 
-**Block Reason**
-No stories to deploy.
+<!--**Block Reason**
+No stories to deploy.-->
 
 **Stories Deployed**
 | Story        | PR        |
 | ------------ | --------- |
-| #StoryNumber | #PRNumber |
+| [#186](https://github.com/ZTL-ARTCC/Current_Website/issues/186) | [#187](https://github.com/ZTL-ARTCC/Current_Website/pull/187) |
 
 **Deploy Notes**
+* Auto formatting tool changes deployed - monitor and verify that nothing on the website breaks
 
 **New Features in Deploy**
 
