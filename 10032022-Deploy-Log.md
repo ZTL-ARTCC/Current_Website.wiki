@@ -1,5 +1,5 @@
 # 10/03/2022 Deploy Log
-_Deploy Tag:_ v2022.10.03
+_Deploy Tag:_ `v2022.10.03`
 
 <!--**Block Reason**
 No stories to deploy-->
