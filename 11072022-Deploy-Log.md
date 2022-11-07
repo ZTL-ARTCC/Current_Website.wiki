@@ -1,13 +1,13 @@
-# 11/07/2022 Deploy Log - BLOCKED
-_Deploy Tag:_
+# 11/07/2022 Deploy Log
+_Deploy Tag:_ `v2022.11.07`
 
-**Block Reason**
-No stories to deploy.
+<!--**Block Reason**
+No stories to deploy.-->
 
 **Stories Deployed**
 | Story        | PR        |
 | ------------ | --------- |
-| #198 | #199 |
+| [#198](https://github.com/ZTL-ARTCC/Current_Website/issues/198) | [#199](https://github.com/ZTL-ARTCC/Current_Website/pull/199) |
 
 **Deploy Notes**
 
