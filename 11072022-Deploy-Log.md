@@ -7,10 +7,11 @@ No stories to deploy.
 **Stories Deployed**
 | Story        | PR        |
 | ------------ | --------- |
-| #StoryNumber | #PRNumber |
+| #198 | #199 |
 
 **Deploy Notes**
 
 **New Features in Deploy**
 
 **Bug Fixes in Deploy**
+* Fixes a bug that prevented INS/MTR from adding a center solo cert for a student
