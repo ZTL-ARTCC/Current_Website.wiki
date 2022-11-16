@@ -9,6 +9,7 @@ Remove this once a deploy is unblocked.
 | ------------ | --------- |
 | [#205](https://github.com/ZTL-ARTCC/Current_Website/issues/205) | [#207](https://github.com/ZTL-ARTCC/Current_Website/pull/207) |
 | NOISS | [#208](https://github.com/ZTL-ARTCC/Current_Website/pull/208) |
+| NA | [#209](https://github.com/ZTL-ARTCC/Current_Website/pull/209)
 
 **Deploy Notes**
 
@@ -17,3 +18,4 @@ Remove this once a deploy is unblocked.
 
 **Bug Fixes in Deploy**
 * Upgrades `node-setup` from `v1` to `v3` in `build/validate` workflow
+* Bump `loader-utils` from `1.4.1` to `1.4.2`
