@@ -16,3 +16,4 @@ Remove this once a deploy is unblocked.
 * Added functionality for INS/MTR to revoke a tower solo cert
 
 **Bug Fixes in Deploy**
+* Upgrades `node-setup` from `v1` to `v3` in `build/validate` workflow
