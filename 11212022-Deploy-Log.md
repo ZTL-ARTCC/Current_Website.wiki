@@ -1,4 +1,4 @@
-# 11/21/2022 Deploy Log - BLOCKED
+# 11/21/2022 Deploy Log
 _Deploy Tag:_ `v2022.11.21`
 
 **Stories Deployed**
