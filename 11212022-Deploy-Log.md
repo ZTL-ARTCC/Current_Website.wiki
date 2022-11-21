@@ -1,17 +1,14 @@
 # 11/21/2022 Deploy Log - BLOCKED
-_Deploy Tag:_ 
-
-**Block Reason**  
-Remove this once a deploy is unblocked.
+_Deploy Tag:_ `v2022.11.21`
 
 **Stories Deployed**
 | Story        | PR        |
 | ------------ | --------- |
 | [#205](https://github.com/ZTL-ARTCC/Current_Website/issues/205) | [#207](https://github.com/ZTL-ARTCC/Current_Website/pull/207) |
 | NOISS | [#208](https://github.com/ZTL-ARTCC/Current_Website/pull/208) |
-| NA | [#209](https://github.com/ZTL-ARTCC/Current_Website/pull/209) |
+| NOISS | [#209](https://github.com/ZTL-ARTCC/Current_Website/pull/209) |
 | [#173](https://github.com/ZTL-ARTCC/Current_Website/issues/173) | [#206](https://github.com/ZTL-ARTCC/Current_Website/pull/206) |
-| NA | [#210](https://github.com/ZTL-ARTCC/Current_Website/pull/210) |
+| NOISS | [#210](https://github.com/ZTL-ARTCC/Current_Website/pull/210) |
 
 **Deploy Notes**
 * VATSIM Connect client & secrets configured and added to .env for prod site
