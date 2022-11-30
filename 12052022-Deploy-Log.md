@@ -7,13 +7,15 @@ Remove this once a deploy is unblocked.
 **Stories Deployed**
 | Story        | PR        |
 | ------------ | --------- |
-| #StoryNumber | #PRNumber |
+| NOISS | [#212](https://github.com/ZTL-ARTCC/Current_Website/pull/212) |
+| NOISS | [#214](https://github.com/ZTL-ARTCC/Current_Website/pull/214) |
+| NOISS | [#211](https://github.com/ZTL-ARTCC/Current_Website/pull/211) |
 
 **Deploy Notes**
-* Any additional information
+* Branch `master` changed to `main`
 
 **New Features in Deploy**
-* Any new features users should be aware of that is included in this deploy
+* Add codeowners file and PR template
 
 **Bug Fixes in Deploy**
-* Any bug fixes that occur in this deploy that users should be aware of
+* Travis CI integration yaml removed
