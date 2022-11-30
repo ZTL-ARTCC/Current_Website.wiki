@@ -1,8 +1,8 @@
-# 12/05/2022 Deploy Log - BLOCKED
+# 12/05/2022 Deploy Log
 _Deploy Tag:_ `vX.X.X`
 
-**Block Reason**  
-Remove this once a deploy is unblocked.
+<!--**Block Reason**  
+Remove this once a deploy is unblocked. -->
 
 **Stories Deployed**
 | Story        | PR        |
