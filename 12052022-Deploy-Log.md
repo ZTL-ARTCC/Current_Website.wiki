@@ -10,12 +10,14 @@ Remove this once a deploy is unblocked. -->
 | NOISS | [#212](https://github.com/ZTL-ARTCC/Current_Website/pull/212) |
 | NOISS | [#214](https://github.com/ZTL-ARTCC/Current_Website/pull/214) |
 | NOISS | [#211](https://github.com/ZTL-ARTCC/Current_Website/pull/211) |
+| [#197](https://github.com/ZTL-ARTCC/Current_Website/issues/197) | [#213](https://github.com/ZTL-ARTCC/Current_Website/pull/213) |
 
 **Deploy Notes**
-* Branch `master` changed to `main`
+* Branch `master` changed to `main` - _no further changes should be necessary when deploying_
 
 **New Features in Deploy**
 * Add codeowners file and PR template
 
 **Bug Fixes in Deploy**
 * Travis CI integration yaml removed
+* Removed legacy discord integration
