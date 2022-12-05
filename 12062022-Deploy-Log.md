@@ -1,4 +1,4 @@
-# 12/05/2022 Deploy Log
+# 12/06/2022 Deploy Log
 _Deploy Tag:_ `vX.X.X`
 
 <!--**Block Reason**  
@@ -11,12 +11,15 @@ Remove this once a deploy is unblocked. -->
 | NOISS | [#214](https://github.com/ZTL-ARTCC/Current_Website/pull/214) |
 | NOISS | [#211](https://github.com/ZTL-ARTCC/Current_Website/pull/211) |
 | [#197](https://github.com/ZTL-ARTCC/Current_Website/issues/197) | [#213](https://github.com/ZTL-ARTCC/Current_Website/pull/213) |
+| [#217](https://github.com/ZTL-ARTCC/Current_Website/issues/217) | [#218](https://github.com/ZTL-ARTCC/Current_Website/pull/218) |
 
 **Deploy Notes**
 * Branch `master` changed to `main` - _no further changes should be necessary when deploying_
 
 **New Features in Deploy**
 * Add codeowners file and PR template
+* Updated documentation
+* Local setup script with docker DB setup
 
 **Bug Fixes in Deploy**
 * Travis CI integration yaml removed
