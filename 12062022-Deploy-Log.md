@@ -1,5 +1,5 @@
-# 12/05/2022 Deploy Log
-_Deploy Tag:_ `v2022.12.05`
+# 12/06/2022 Deploy Log
+_Deploy Tag:_ `v2022.12.06`
 
 <!--**Block Reason**  
 Remove this once a deploy is unblocked. -->
