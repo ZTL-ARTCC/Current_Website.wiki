@@ -9,9 +9,9 @@ _Deploy Tag:_ `vX.X.X`
 Remove this once a deploy is unblocked.
 
 **Stories Deployed**
-| Story        | PR        |
-| ------------ | --------- |
-| #StoryNumber | #PRNumber |
+| Story        | PR        | Toggle |
+| ------------ | --------- | ------ |
+| #StoryNumber | #PRNumber |        |
 
 **Deploy Notes**
 * Any additional information
