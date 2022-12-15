@@ -7,10 +7,13 @@ No stories to deploy
 **Stories Deployed**
 | Story        | PR        |
 | ------------ | --------- |
-| #StoryNumber | #PRNumber |
+| #190 | #219 |
+| NOISS | #224 |
 
 **Deploy Notes**
 
 **New Features in Deploy**
+* Adds training department dashboard viewable by senior staff
+* Removes Thanksgiving theme, re-enables Winter theme
 
 **Bug Fixes in Deploy**
