@@ -1,14 +1,11 @@
-# 12/12/2022 Deploy Log - BLOCKED
-_Deploy Tag:_ `vX.X.X`
-
-**Block Reason**  
-No stories to deploy
+# 12/12/2022 Deploy Log
+_Deploy Tag:_ `v2022.12.19`
 
 **Stories Deployed**
 | Story        | PR        |
 | ------------ | --------- |
-| #190 | #219 |
-| NOISS | #224 |
+| [#190](https://github.com/ZTL-ARTCC/Current_Website/issues/190) | [#219](https://github.com/ZTL-ARTCC/Current_Website/pull/219) |
+| NOISS | [#224](https://github.com/ZTL-ARTCC/Current_Website/pull/224) |
 
 **Deploy Notes**
 
