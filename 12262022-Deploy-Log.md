@@ -7,8 +7,8 @@ No stories to deploy.
 **Stories Deployed**
 | Story        | PR        | Toggle |
 | ------------ | --------- | ------ |
-| [#221](https://github.com/ZTL-ARTCC/Current_Website/issues/221) | [#227](https://github.com/ZTL-ARTCC/Current_Website/pulls/227) |        |
-| NOISS | [#229](https://github.com/ZTL-ARTCC/Current_Website/pulls/229) |        |
+| [#221](https://github.com/ZTL-ARTCC/Current_Website/issues/221) | [#227](https://github.com/ZTL-ARTCC/Current_Website/pull/227) |        |
+| NOISS | [#229](https://github.com/ZTL-ARTCC/Current_Website/pull/229) |        |
 
 **Deploy Notes**
 
