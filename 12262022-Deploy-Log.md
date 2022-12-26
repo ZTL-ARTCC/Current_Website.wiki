@@ -1,8 +1,5 @@
-# 12/26/2022 Deploy Log - BLOCKED
-_Deploy Tag:_ `vX.X.X`
-
-**Block Reason**  
-No stories to deploy.
+# 12/26/2022 Deploy Log
+_Deploy Tag:_ `v2022.12.26`
 
 **Stories Deployed**
 | Story        | PR        | Toggle |
