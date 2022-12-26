@@ -5,3 +5,4 @@
 * Deploy Logs
   * [2023](https://github.com/ZTL-ARTCC/Current_Website/wiki/Deploy-Logs-2023)
   * [2022](https://github.com/ZTL-ARTCC/Current_Website/wiki/Deploy-Logs-2022)
+  * [_Template_](https://github.com/ZTL-ARTCC/Current_Website/wiki/Deploy-Log-Template)
