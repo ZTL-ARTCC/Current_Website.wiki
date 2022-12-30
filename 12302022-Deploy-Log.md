@@ -4,7 +4,7 @@ _Deploy Tag:_ `v2022.12.30`
 **Stories Deployed**
 | Story        | PR        | Toggle |
 | ------------ | --------- | ------ |
-| [#221](https://github.com/ZTL-ARTCC/Current_Website/issues/221) | [#227](https://github.com/ZTL-ARTCC/Current_Website/pull/227) |        |
+| [#238](https://github.com/ZTL-ARTCC/Current_Website/issues/238) | [#237](https://github.com/ZTL-ARTCC/Current_Website/pull/237) | `realops` (existing) |
 
 **Deploy Notes**
 * _This deploy was done off schedule to fix a realops bug and vulnerability_
