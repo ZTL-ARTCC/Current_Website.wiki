@@ -7,7 +7,7 @@ Remove this once a deploy is unblocked.
 **Stories Deployed**
 | Story        | PR        | Toggle |
 | ------------ | --------- | ------ |
-| [#215](https://github.com/ZTL-ARTCC/Current_Website/issues/215) | [#240](https://github.com/ZTL-ARTCC/Current_Website/pulls/240) | NA |
+| [#215](https://github.com/ZTL-ARTCC/Current_Website/issues/215) | [#240](https://github.com/ZTL-ARTCC/Current_Website/pull/240) | NA |
 
 **Deploy Notes**
 
