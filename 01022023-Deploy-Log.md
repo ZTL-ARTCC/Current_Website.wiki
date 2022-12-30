@@ -7,10 +7,11 @@ Remove this once a deploy is unblocked.
 **Stories Deployed**
 | Story        | PR        | Toggle |
 | ------------ | --------- | ------ |
-| [#StoryNumber](https://github.com/ZTL-ARTCC/Current_Website/issues/StoryNumber) | [#PRNumber](https://github.com/ZTL-ARTCC/Current_Website/pulls/PRNumber) | `toggle_name` |
+| [#215](https://github.com/ZTL-ARTCC/Current_Website/issues/215) | [#240](https://github.com/ZTL-ARTCC/Current_Website/pulls/240) | NA |
 
 **Deploy Notes**
 
 **New Features in Deploy**
 
 **Bug Fixes in Deploy**
+* Fixes received spelling error in feedback reply
