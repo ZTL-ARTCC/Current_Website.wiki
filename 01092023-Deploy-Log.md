@@ -1,16 +1,14 @@
-# 01/09/2023 Deploy Log - BLOCKED
+# 01/09/2023 Deploy Log
 _Deploy Tag:_ `vX.X.X`
-
-**Block Reason**  
-Remove this once a deploy is unblocked.
 
 **Stories Deployed**
 | Story        | PR        | Toggle |
 | ------------ | --------- | ------ |
-| [#StoryNumber](https://github.com/ZTL-ARTCC/Current_Website/issues/StoryNumber) | [#PRNumber](https://github.com/ZTL-ARTCC/Current_Website/pull/PRNumber) | `toggle_name` |
+| NOISS | [#246](https://github.com/ZTL-ARTCC/Current_Website/pull/246) | |
 
 **Deploy Notes**
 
 **New Features in Deploy**
+* Add toggle to story issue template
 
 **Bug Fixes in Deploy**
