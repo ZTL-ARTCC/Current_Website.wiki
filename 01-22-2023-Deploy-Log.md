@@ -1,4 +1,4 @@
-# 01/04/2023 Deploy Log
+# 01/22/2023 Deploy Log
 _Deploy Tag:_ `v2023.01.22`
 
 **Stories Deployed**
