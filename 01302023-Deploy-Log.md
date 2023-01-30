@@ -1,5 +1,5 @@
 # 01/30/2023 Deploy Log
-_Deploy Tag:_ `vX.X.X`
+_Deploy Tag:_ `v2023.01.30`
 
 **Block Reason**  
 Remove this once a deploy is unblocked.
