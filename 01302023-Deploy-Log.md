@@ -1,9 +1,6 @@
 # 01/30/2023 Deploy Log
 _Deploy Tag:_ `v2023.01.30`
 
-**Block Reason**  
-Remove this once a deploy is unblocked.
-
 **Stories Deployed**
 | Story        | PR        | Toggle |
 | ------------ | --------- | ------ |
@@ -11,6 +8,7 @@ Remove this once a deploy is unblocked.
 | [#239](https://github.com/ZTL-ARTCC/Current_Website/issues/239) |[#252](https://github.com/ZTL-ARTCC/Current_Website/pull/252) | NA | 
 
 **Deploy Notes**
+- Deployed 01/30/2023 - no issues KJP
 
 **New Features in Deploy**
 
