@@ -1,4 +1,4 @@
-# 01/30/2023 Deploy Log - BLOCKED
+# 01/30/2023 Deploy Log
 _Deploy Tag:_ `vX.X.X`
 
 **Block Reason**  
