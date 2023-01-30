@@ -8,7 +8,7 @@ Remove this once a deploy is unblocked.
 | Story        | PR        | Toggle |
 | ------------ | --------- | ------ |
 | NOISS | [#248](https://github.com/ZTL-ARTCC/Current_Website/pull/248) | NA |
-| [#239] |[#252](https://github.com/ZTL-ARTCC/Current_Website/pull/252) | NA | 
+| [#239](https://github.com/ZTL-ARTCC/Current_Website/issues/239) |[#252](https://github.com/ZTL-ARTCC/Current_Website/pull/252) | NA | 
 
 **Deploy Notes**
 
