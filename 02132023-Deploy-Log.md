@@ -8,12 +8,14 @@ _Deploy Tag:_ `vX.X.X`
 | NOISS | [#249](https://github.com/ZTL-ARTCC/Current_Website/pull/249) | |
 | [#230](https://github.com/ZTL-ARTCC/Current_Website/issues/230) | [#254](https://github.com/ZTL-ARTCC/Current_Website/pull/254) | |
 | [#245](https://github.com/ZTL-ARTCC/Current_Website/issues/245) | [#256](https://github.com/ZTL-ARTCC/Current_Website/pull/256) | |
+| [#191](https://github.com/ZTL-ARTCC/Current_Website/issues/191) | [#258](https://github.com/ZTL-ARTCC/Current_Website/pull/258) | |
 
 **Deploy Notes**
-* Any additional information
+* Verify that cloudflare asset cache has been dumped
 
 **New Features in Deploy**
 * Adds datepicker logic to realops flight add/edit
+* Upgrade ckeditor and move to npm management
 
 **Bug Fixes in Deploy**
 * Bump symfony/http-kernel from 6.0.16 to 6.0.20
