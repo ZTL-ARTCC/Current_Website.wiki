@@ -9,6 +9,8 @@ _Deploy Tag:_ `vX.X.X`
 | [#230](https://github.com/ZTL-ARTCC/Current_Website/issues/230) | [#254](https://github.com/ZTL-ARTCC/Current_Website/pull/254) | |
 | [#245](https://github.com/ZTL-ARTCC/Current_Website/issues/245) | [#256](https://github.com/ZTL-ARTCC/Current_Website/pull/256) | |
 | [#191](https://github.com/ZTL-ARTCC/Current_Website/issues/191) | [#258](https://github.com/ZTL-ARTCC/Current_Website/pull/258) | |
+| NOISS | [#260](https://github.com/ZTL-ARTCC/Current_Website/pull/260) | |
+| [#202](https://github.com/ZTL-ARTCC/Current_Website/issues/202) | [#259](https://github.com/ZTL-ARTCC/Current_Website/pull/259) | |
 
 **Deploy Notes**
 * Verify that cloudflare asset cache has been dumped
@@ -21,3 +23,7 @@ _Deploy Tag:_ `vX.X.X`
 * Bump symfony/http-kernel from 6.0.16 to 6.0.20
 * Realops pilot booking issues fixed - ID is now being assigned properly on login
 * Removes extra column from admin new feedback view
+
+**Tech Debt**
+* Removes old sidebar chat and associated db table
+* Removes old TrainingController and associated methods
