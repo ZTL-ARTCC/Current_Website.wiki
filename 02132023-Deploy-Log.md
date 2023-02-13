@@ -12,12 +12,14 @@ _Deploy Tag:_ `vX.X.X`
 | NOISS | [#260](https://github.com/ZTL-ARTCC/Current_Website/pull/260) | |
 | [#202](https://github.com/ZTL-ARTCC/Current_Website/issues/202) | [#259](https://github.com/ZTL-ARTCC/Current_Website/pull/259) | |
 | NOISS | [#261](https://github.com/ZTL-ARTCC/Current_Website/pull/261) | |
+| [#235] (https://github.com/ZTL-ARTCC/Current_Website/issues/235) | [#257] (https://github.com/ZTL-ARTCC/Current_Website/pull/257) | |
 
 **Deploy Notes**
 * Verify that cloudflare asset cache has been dumped
 
 **New Features in Deploy**
 * Adds datepicker logic to realops flight add/edit
+* Adds pilot email in realops admin view
 * Upgrade ckeditor and move to npm management
 
 **Bug Fixes in Deploy**
