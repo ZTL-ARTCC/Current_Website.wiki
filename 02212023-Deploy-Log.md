@@ -6,6 +6,7 @@ _Deploy Tag:_ `vX.X.X`
 | ------------ | --------- | ------ |
 | [#232](https://github.com/ZTL-ARTCC/Current_Website/issues/232) | [#267](https://github.com/ZTL-ARTCC/Current_Website/pull/267) | |
 | [#200](https://github.com/ZTL-ARTCC/Current_Website/issues/200) | [#262](https://github.com/ZTL-ARTCC/Current_Website/pull/262) | |
+| NOISS | [#268](https://github.com/ZTL-ARTCC/Current_Website/pull/268) | |
 
 **Deploy Notes**
 * This update changes styles... need to dump cache
@@ -22,3 +23,4 @@ _Deploy Tag:_ `vX.X.X`
 * Restyles the info/warning banner so the background matches the dark theme
 
 **Bug Fixes in Deploy**
+* Fixes close script tag for app.js imports
