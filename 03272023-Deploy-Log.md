@@ -6,6 +6,7 @@ _Deploy Tag:_ `vX.X.X`
 | ------------ | --------- | ------ |
 | NOISS | [#276](https://github.com/ZTL-ARTCC/Current_Website/pull/276) | NA |
 | [#274](https://github.com/ZTL-ARTCC/Current_Website/issues/274) | [#279](https://github.com/ZTL-ARTCC/Current_Website/pull/279) | NA |
+| [#277](https://github.com/ZTL-ARTCC/Current_Website/issues/277) | [#278](https://github.com/ZTL-ARTCC/Current_Website/pull/278) | NA |
 
 **Deploy Notes**
 
@@ -14,3 +15,4 @@ _Deploy Tag:_ `vX.X.X`
 
 **Bug Fixes in Deploy**
 * Bump webpack from 5.74.0 to 5.76.1
+* Adds functionality back into WYSIWYG editor
