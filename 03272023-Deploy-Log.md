@@ -1,14 +1,16 @@
-# 03/20/2023 Deploy Log
+# 03/27/2023 Deploy Log
 _Deploy Tag:_ `vX.X.X`
 
 **Stories Deployed**
 | Story        | PR        | Toggle |
 | ------------ | --------- | ------ |
 | NOISS | [#276](https://github.com/ZTL-ARTCC/Current_Website/pull/276) | NA |
+| [#274](https://github.com/ZTL-ARTCC/Current_Website/issues/274) | [#279](https://github.com/ZTL-ARTCC/Current_Website/pull/279) | NA |
 
 **Deploy Notes**
 
 **New Features in Deploy**
+* Adds button for EC to trigger event reminder emails
 
 **Bug Fixes in Deploy**
 * Bump webpack from 5.74.0 to 5.76.1
