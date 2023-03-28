@@ -1,5 +1,5 @@
-# 03/27/2023 Deploy Log
-_Deploy Tag:_ `vX.X.X`
+# 03/28/2023 Deploy Log
+_Deploy Tag:_ `v2023.03.28`
 
 **Stories Deployed**
 | Story        | PR        | Toggle |
