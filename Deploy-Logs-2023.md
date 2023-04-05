@@ -1,7 +1,7 @@
 # Deploy Logs 2023
 Deploys occur once a week on Mondays at 07:00 eastern time. Below is a list of logs for each deploy and each log will contain information for each deploy.
 
-* [04/05/2023](https://github.com/ZTL-ARTCC/Current_Website/wiki/04052023-Deploy-Log)
+* [04/10/2023](https://github.com/ZTL-ARTCC/Current_Website/wiki/04102023-Deploy-Log)
 * [03/28/2023](https://github.com/ZTL-ARTCC/Current_Website/wiki/03282023-Deploy-Log)
 * [02/27/2023](https://github.com/ZTL-ARTCC/Current_Website/wiki/02272023-Deploy-Log)
 * [02/21/2023](https://github.com/ZTL-ARTCC/Current_Website/wiki/02212023-Deploy-Log)
