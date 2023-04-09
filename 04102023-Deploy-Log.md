@@ -7,6 +7,7 @@ _Deploy Tag:_ `vX.X.X`
 | [#241](https://github.com/ZTL-ARTCC/Current_Website/issues/241) | [#280](https://github.com/ZTL-ARTCC/Current_Website/pull/280) | NA |
 | [#243](https://github.com/ZTL-ARTCC/Current_Website/issues/243) | [#282](https://github.com/ZTL-ARTCC/Current_Website/pull/282) | NA |
 | [#263](https://github.com/ZTL-ARTCC/Current_Website/issues/263) | [#270](https://github.com/ZTL-ARTCC/Current_Website/pull/270) | NA |
+| NOISS | [#269](https://github.com/ZTL-ARTCC/Current_Website/pull/269) | NA |
 
 **Deploy Notes**
 * Verified on 4/9 that PROD and all support environments are running PHP 8.1
@@ -14,6 +15,7 @@ _Deploy Tag:_ `vX.X.X`
 **New Features in Deploy**
 * Upgrades Laravel to 10.x baseline
 * Upgrades PHP version to 8.1
+* Add cloudflare cache clearing step to deploy workflow
 
 **Bug Fixes in Deploy**
 * Fixes 'Controller Online' logic by validating time before Carbon init
