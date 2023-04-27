@@ -10,5 +10,6 @@ _Deploy Tag:_ `vX.X.X`
 **Deploy Notes**
 
 **New Features in Deploy**
+* Updates composer/guzzle dependency
 
 **Bug Fixes in Deploy**
