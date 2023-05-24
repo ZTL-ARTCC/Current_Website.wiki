@@ -8,7 +8,7 @@ _Deploy Tag:_ `vX.X.X`
 | [#294](https://github.com/ZTL-ARTCC/Current_Website/issues/294) | [#295](https://github.com/ZTL-ARTCC/Current_Website/pull/295) | |
 | NOISS | [#299](https://github.com/ZTL-ARTCC/Current_Website/pull/299) | `online_controller_debug` |
 | [#289](https://github.com/ZTL-ARTCC/Current_Website/issues/289) | [#298](https://github.com/ZTL-ARTCC/Current_Website/pull/298) | |
-| [#275](https://github.com/ZTL-ARTCC/Current_Website/issues/275) [#286](https://github.com/ZTL-ARTCC/Current_Website/issues/286) [#297](https://github.com/ZTL-ARTCC/Current_Website/issues/297) | [#296](https://github.com/ZTL-ARTCC/Current_Website/pull/296) | |
+| [#275](https://github.com/ZTL-ARTCC/Current_Website/issues/275) [#286](https://github.com/ZTL-ARTCC/Current_Website/issues/286) [#287](https://github.com/ZTL-ARTCC/Current_Website/issues/287) [#297](https://github.com/ZTL-ARTCC/Current_Website/issues/297) | [#296](https://github.com/ZTL-ARTCC/Current_Website/pull/296) | |
 
 **Deploy Notes**
 * Add toggle `online_controller_debug`
