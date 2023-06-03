@@ -7,7 +7,7 @@ _Deploy Tag:_ `vX.X.X`
 | NOISS | [#305](https://github.com/ZTL-ARTCC/Current_Website/pull/305) | NA |
 | NOISS | [#310](https://github.com/ZTL-ARTCC/Current_Website/pull/310) | NA |
 | [#301](https://github.com/ZTL-ARTCC/Current_Website/issues/301) | [#308](https://github.com/ZTL-ARTCC/Current_Website/pull/308) | NA |
-| [#303](https://github.com/ZTL-ARTCC/Current_Website/issues/303) [#304](https://github.com/ZTL-ARTCC/Current_Website/issues/304) | [#306](https://github.com/ZTL-ARTCC/Current_Website/pull/306) | NA |
+| [#303](https://github.com/ZTL-ARTCC/Current_Website/issues/303), [#304](https://github.com/ZTL-ARTCC/Current_Website/issues/304) | [#306](https://github.com/ZTL-ARTCC/Current_Website/pull/306) | NA |
 
 **Deploy Notes**
 
