@@ -9,6 +9,7 @@ _Deploy Tag:_ `vX.X.X`
 | [#301](https://github.com/ZTL-ARTCC/Current_Website/issues/301) | [#308](https://github.com/ZTL-ARTCC/Current_Website/pull/308) | NA |
 | [#303](https://github.com/ZTL-ARTCC/Current_Website/issues/303), [#304](https://github.com/ZTL-ARTCC/Current_Website/issues/304) | [#306](https://github.com/ZTL-ARTCC/Current_Website/pull/306) | NA |
 | [#285](https://github.com/ZTL-ARTCC/Current_Website/issues/285) | [#307](https://github.com/ZTL-ARTCC/Current_Website/pull/307) | NA |
+| [#300](https://github.com/ZTL-ARTCC/Current_Website/issues/300) | [#309](https://github.com/ZTL-ARTCC/Current_Website/pull/309) | NA |
 
 **Deploy Notes**
 
@@ -18,6 +19,7 @@ _Deploy Tag:_ `vX.X.X`
 * Adds AEC-Ghost role and Events Team role
 * Adds event and general options to feedback system
 * Adds route for CID slug to seed the feedback form
+* Integrates setmore appointments into controller profile view
 
 **Bug Fixes in Deploy**
 * Corrects event reminder email bug
