@@ -1,0 +1,14 @@
+# 07/10/2023 Deploy Log
+_Deploy Tag:_ `vX.X.X`
+
+**Stories Deployed**
+| Story        | PR        | Toggle |
+| ------------ | --------- | ------ |
+| [#255](https://github.com/ZTL-ARTCC/Current_Website/issues/255) | [#313](https://github.com/ZTL-ARTCC/Current_Website/pull/313) | |
+
+**Deploy Notes**
+
+**New Features in Deploy**
+* Auto-updating logo based on time of year
+
+**Bug Fixes in Deploy**
