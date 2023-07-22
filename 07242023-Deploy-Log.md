@@ -4,10 +4,13 @@ _Deploy Tag:_ `vX.X.X`
 **Stories Deployed**
 | Story        | PR        | Toggle |
 | ------------ | --------- | ------ |
-| [#StoryNumber](https://github.com/ZTL-ARTCC/Current_Website/issues/StoryNumber) | [#PRNumber](https://github.com/ZTL-ARTCC/Current_Website/pull/PRNumber) | `toggle_name` |
+| NOISS | [#318](https://github.com/ZTL-ARTCC/Current_Website/pull/318) | NA |
+| NOISS | [#319](https://github.com/ZTL-ARTCC/Current_Website/pull/319) | NA |
 
 **Deploy Notes**
 
 **New Features in Deploy**
 
 **Bug Fixes in Deploy**
+* Bump semver from 6.3.0 to 6.3.1
+* Bump word-wrap from 1.2.3 to 1.2.4
