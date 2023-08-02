@@ -1,4 +1,4 @@
-# 07/24/2023 Deploy Log
+# 08/07/2023 Deploy Log
 _Deploy Tag:_ `vX.X.X`
 
 **Stories Deployed**
@@ -6,6 +6,7 @@ _Deploy Tag:_ `vX.X.X`
 | ------------ | --------- | ------ |
 | NOISS | [#318](https://github.com/ZTL-ARTCC/Current_Website/pull/318) | NA |
 | NOISS | [#319](https://github.com/ZTL-ARTCC/Current_Website/pull/319) | NA |
+| NOISS | [#320](https://github.com/ZTL-ARTCC/Current_Website/pull/320) | NA |
 
 **Deploy Notes**
 
