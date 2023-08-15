@@ -17,3 +17,4 @@ _Deploy Tag:_ `vX.X.X`
 **Bug Fixes in Deploy**
 * Bump semver from 6.3.0 to 6.3.1
 * Bump word-wrap from 1.2.3 to 1.2.4
+* Fixes tower solo fields maxlength error
