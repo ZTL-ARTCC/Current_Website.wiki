@@ -17,4 +17,5 @@ _Deploy Tag:_ `vX.X.X`
 * Adds local hero award and modifies award infrastructure for better usability 
 
 **Bug Fixes in Deploy**
-*Fixed typo in pilot's guide
+
+* Fixed typo in pilot's guide
