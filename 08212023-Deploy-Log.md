@@ -6,11 +6,13 @@ _Deploy Tag:_ `vX.X.X`
 | ------------ | --------- | ------ |
 | [#326](https://github.com/ZTL-ARTCC/Current_Website/issues/326) | [#331](https://github.com/ZTL-ARTCC/Current_Website/pull/331) | |
 | [#311](https://github.com/ZTL-ARTCC/Current_Website/issues/311) | [#317](https://github.com/ZTL-ARTCC/Current_Website/pull/317) | |
+| [#329](https://github.com/ZTL-ARTCC/Current_Website/issues/329) | [#336](https://github.com/ZTL-ARTCC/Current_Website/pull/336) | `local-hero` |
 
 **Deploy Notes**
 
 **New Features in Deploy**
 * Added account bot linking procedures to TS view
 * Adds limited roster edit permissions to EC and restructures events team permissions structure
+* Adds local hero award and modifies award infrastructure for better usability 
 
 **Bug Fixes in Deploy**
