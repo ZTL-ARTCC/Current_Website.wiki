@@ -8,6 +8,7 @@ _Deploy Tag:_ `vX.X.X`
 | [#311](https://github.com/ZTL-ARTCC/Current_Website/issues/311) | [#317](https://github.com/ZTL-ARTCC/Current_Website/pull/317) | |
 | [#329](https://github.com/ZTL-ARTCC/Current_Website/issues/329) | [#336](https://github.com/ZTL-ARTCC/Current_Website/pull/336) | `local-hero` |
 | [#337](https://github.com/ZTL-ARTCC/Current_Website/issues/337) | [#338](https://github.com/ZTL-ARTCC/Current_Website/pull/338) | |
+| [#330](https://github.com/ZTL-ARTCC/Current_Website/issues/330) | [#332](https://github.com/ZTL-ARTCC/Current_Website/pull/332) | |
 
 **Deploy Notes**
 
@@ -17,5 +18,5 @@ _Deploy Tag:_ `vX.X.X`
 * Adds local hero award and modifies award infrastructure for better usability 
 
 **Bug Fixes in Deploy**
-
 * Fixed typo in pilot's guide
+* Removes orphaned teamspeak blade
