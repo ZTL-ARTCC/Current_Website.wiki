@@ -9,7 +9,6 @@ _Deploy Tag:_ `vX.X.X`
 | [#329](https://github.com/ZTL-ARTCC/Current_Website/issues/329) | [#336](https://github.com/ZTL-ARTCC/Current_Website/pull/336) | `local-hero` |
 | [#337](https://github.com/ZTL-ARTCC/Current_Website/issues/337) | [#338](https://github.com/ZTL-ARTCC/Current_Website/pull/338) | |
 | [#330](https://github.com/ZTL-ARTCC/Current_Website/issues/330) | [#340](https://github.com/ZTL-ARTCC/Current_Website/pull/340) | |
-| [#333](https://github.com/ZTL-ARTCC/Current_Website/pull/334) | |
 
 **Deploy Notes**
 
