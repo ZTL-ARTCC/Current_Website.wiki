@@ -8,8 +8,8 @@ _Deploy Tag:_ `vX.X.X`
 | [#312](https://github.com/ZTL-ARTCC/https://github.com/ZTL-ARTCC/Current_Website/issues/312), [#323](https://github.com/ZTL-ARTCC/Current_Website/issues/323) | [#335](https://github.com/ZTL-ARTCC/Current_Website/pull/335) | N/A |
 
 **Deploy Notes**
-- The VATUSA API base URL is now configurable with the environment variable `VATUSA_BASE_URL` - it defaults to `https://api.vatusa.net` so no changes are needed on prod instances
-- **Major Change** - New dependencies added due to merge of #335. Take careful care with deployment to ensure it is successful to avoid downtime
+- The VATUSA API base URL is now configurable with the environment variable `VATUSA_BASE_URL` - it defaults to `https://api.vatusa.net` so no changes are needed on production instances, but you can add `VATUSA_BASE_URL=https://api.vatusa.net` if needed
+- **Major Change** - New dependencies added due to merge of #335. Take care with deployment to ensure it is successful to avoid downtime - ensure the site starts and is accessible - errors will show themselves when you attempt to migrate
 
 **New Features in Deploy**
 - Upon logging in for the first time after this deployment the user's timezone will be automatically detected and saved to their profile
