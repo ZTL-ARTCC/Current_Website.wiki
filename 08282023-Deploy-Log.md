@@ -7,6 +7,7 @@ _Deploy Tag:_ `vX.X.X`
 | NOISS | [#344](https://github.com/ZTL-ARTCC/Current_Website/pull/344) | N/A |
 | [#312](https://github.com/ZTL-ARTCC/https://github.com/ZTL-ARTCC/Current_Website/issues/312), [#323](https://github.com/ZTL-ARTCC/Current_Website/issues/323) | [#335](https://github.com/ZTL-ARTCC/Current_Website/pull/335) | N/A |
 | [#345](https://github.com/ZTL-ARTCC/Current_Website/issues/345) | [#346](https://github.com/ZTL-ARTCC/Current_Website/pull/346) | N/A |
+| NOISS | [#347](https://github.com/ZTL-ARTCC/Current_Website/pull/347) | N/A |
 
 **Deploy Notes**
 - The VATUSA API base URL is now configurable with the environment variable `VATUSA_BASE_URL` - it defaults to `https://api.vatusa.net` so no changes are needed on production instances, but you can add `VATUSA_BASE_URL=https://api.vatusa.net` if needed
@@ -21,3 +22,4 @@ _Deploy Tag:_ `vX.X.X`
 
 **Bug Fixes in Deploy**
 - Remove old unused multi-registration system
+- Updates Denver overflight API URL
