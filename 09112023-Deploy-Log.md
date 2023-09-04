@@ -9,5 +9,6 @@ _Deploy Tag:_ `vX.X.X`
 **Deploy Notes**
 
 **New Features in Deploy**
+- Assistant training admin now has a description
 
 **Bug Fixes in Deploy**
