@@ -5,6 +5,7 @@ _Deploy Tag:_ `vX.X.X`
 | Story        | PR        | Toggle |
 | ------------ | --------- | ------ |
 | [#359](https://github.com/ZTL-ARTCC/Current_Website/issues/359) | [#363](https://github.com/ZTL-ARTCC/Current_Website/pull/363) | N/A |
+| NOISS | [#367](https://github.com/ZTL-ARTCC/Current_Website/pull/367) | N/A |
 
 **Deploy Notes**
 
@@ -12,3 +13,4 @@ _Deploy Tag:_ `vX.X.X`
 - Assistant training admin now has a description
 
 **Bug Fixes in Deploy**
+- Leaving the event time fields blank will now sign you up for the whole event again
