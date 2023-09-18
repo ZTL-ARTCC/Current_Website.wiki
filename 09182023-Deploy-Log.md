@@ -9,5 +9,6 @@ _Deploy Tag:_ `v2023.09.18`
 **Deploy Notes**
 
 **New Features in Deploy**
+- Adds long-field remarks to event sign-ups visible by EC
 
 **Bug Fixes in Deploy**
