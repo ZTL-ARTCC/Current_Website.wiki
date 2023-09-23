@@ -6,7 +6,7 @@ _Deploy Tag:_ `vX.X.X`
 | ------------ | --------- | ------ |
 | [#372](https://github.com/ZTL-ARTCC/Current_Website/issues/372) | [#373](https://github.com/ZTL-ARTCC/Current_Website/pull/373) | NA |
 | [#351](https://github.com/ZTL-ARTCC/Current_Website/issues/351) | [#369](https://github.com/ZTL-ARTCC/Current_Website/pull/369) | `auto_support_events (for autorun)
-| [#322] (https://github.com/ZTL-ARTCC/Current_Website/issues/322) | [#375](https://github.com/ZTL-ARTCC/Current_Website/pull/375) | NA |
+| [#322](https://github.com/ZTL-ARTCC/Current_Website/issues/322) | [#375](https://github.com/ZTL-ARTCC/Current_Website/pull/375) | NA |
 
 **Deploy Notes**
 
