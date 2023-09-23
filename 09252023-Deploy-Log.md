@@ -14,7 +14,7 @@ _Deploy Tag:_ `vX.X.X`
 - Automates support events for neighboring artccs (must be approved by EC before being published)
 - Feature toggle `auto_support_events` controls automatic runs of the SupportEvents:UpdateSupportEvents task
 - New task SupportEvents:UpdateSupportEvents to run the support event fetcher
-- New logic for visit requests, visit requests now will update if the request is < 90 days old. New row is added when request by CID is > 90 days old
+- New logic for visit requests, visit requests now will update if the previous request was last updated within 90 days. New row is added when previous request has not been updated in more than 90 days
 
 **Bug Fixes in Deploy**
 - Adds error handling to training ticket email routine
