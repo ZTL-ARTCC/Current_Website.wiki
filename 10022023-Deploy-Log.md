@@ -4,10 +4,11 @@ _Deploy Tag:_ `vX.X.X`
 **Stories Deployed**
 | Story        | PR        | Toggle |
 | ------------ | --------- | ------ |
-| [#StoryNumber](https://github.com/ZTL-ARTCC/Current_Website/issues/StoryNumber) | [#PRNumber](https://github.com/ZTL-ARTCC/Current_Website/pull/PRNumber) | `toggle_name` |
+| NOISS | [#378](https://github.com/ZTL-ARTCC/Current_Website/pull/378) | N/A |
 
 **Deploy Notes**
 
 **New Features in Deploy**
 
 **Bug Fixes in Deploy**
+- FNOs are pulled for Friday, not Saturday
