@@ -5,7 +5,7 @@ _Deploy Tag:_ `vX.X.X`
 | Story        | PR        | Toggle |
 | ------------ | --------- | ------ |
 | NOISS | [#378](https://github.com/ZTL-ARTCC/Current_Website/pull/378) | N/A |
-| [#376] (https://github.com/ZTL-ARTCC/Current_Website/issues/376) |[#379](https://github.com/ZTL-ARTCC/Current_Website/pull/379) | N/A |
+| [#376](https://github.com/ZTL-ARTCC/Current_Website/issues/376) |[#379](https://github.com/ZTL-ARTCC/Current_Website/pull/379) | N/A |
 
 **Deploy Notes**
 - Organized online Cab position order on main page
