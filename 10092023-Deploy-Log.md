@@ -4,7 +4,7 @@ _Deploy Tag:_ `vX.X.X`
 **Stories Deployed**
 | Story        | PR        | Toggle |
 | ------------ | --------- | ------ |
-| [#StoryNumber](https://github.com/ZTL-ARTCC/Current_Website/issues/StoryNumber) | [#PRNumber](https://github.com/ZTL-ARTCC/Current_Website/pull/PRNumber) | `toggle_name` |
+| NOISS | [#390](https://github.com/ZTL-ARTCC/Current_Website/pull/390) | |
 | [#376](https://github.com/ZTL-ARTCC/Current_Website/issues/376) | [#387](https://github.com/ZTL-ARTCC/Current_Website/pull/387) | N/A
 
 **Deploy Notes**
@@ -13,3 +13,4 @@ _Deploy Tag:_ `vX.X.X`
 
 **Bug Fixes in Deploy**
 - If two of the same position are online in cab only 1 badge will show
+- Bump postcss from 8.4.21 to 8.4.31 resolves vulnerability (dependabot)
