@@ -5,6 +5,7 @@ _Deploy Tag:_ `vX.X.X`
 | Story        | PR        | Toggle |
 | ------------ | --------- | ------ |
 | [#StoryNumber](https://github.com/ZTL-ARTCC/Current_Website/issues/StoryNumber) | [#PRNumber](https://github.com/ZTL-ARTCC/Current_Website/pull/PRNumber) | `toggle_name` |
+| NOISS | [#396](https://github.com/ZTL-ARTCC/Current_Website/pull/396) | |
 
 **Deploy Notes**
 
