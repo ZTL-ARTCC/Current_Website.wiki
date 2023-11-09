@@ -4,10 +4,11 @@ _Deploy Tag:_ `vX.X.X`
 **Stories Deployed**
 | Story        | PR        | Toggle |
 | ------------ | --------- | ------ |
-| [#StoryNumber](https://github.com/ZTL-ARTCC/Current_Website/issues/StoryNumber) | [#PRNumber](https://github.com/ZTL-ARTCC/Current_Website/pull/PRNumber) | `toggle_name` |
+| [#399](https://github.com/ZTL-ARTCC/Current_Website/issues/399) | [#403](https://github.com/ZTL-ARTCC/Current_Website/pull/403) | NA |
 
 **Deploy Notes**
 
 **New Features in Deploy**
+- Adds CIDs to feedback select list
 
 **Bug Fixes in Deploy**
