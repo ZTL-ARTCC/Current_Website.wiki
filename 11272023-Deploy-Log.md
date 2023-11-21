@@ -1,4 +1,4 @@
-# 11/20/2023 Deploy Log
+# 11/27/2023 Deploy Log
 _Deploy Tag:_ `vX.X.X`
 
 **Stories Deployed**
