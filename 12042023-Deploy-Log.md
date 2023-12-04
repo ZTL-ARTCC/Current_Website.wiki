@@ -5,10 +5,12 @@ _Deploy Tag:_ `vX.X.X`
 | Story        | PR        | Toggle |
 | ------------ | --------- | ------ |
 | [#412](https://github.com/ZTL-ARTCC/Current_Website/issues/412) | [#413](https://github.com/ZTL-ARTCC/Current_Website/pull/413) | NA |
+| [#406](https://github.com/ZTL-ARTCC/Current_Website/issues/406) | [#408](https://github.com/ZTL-ARTCC/Current_Website/pull/408) | NA |
 
 **Deploy Notes**
 
 **New Features in Deploy**
+- Adds a routine to auto-sync the visitor roster with VATUSA
 
 **Bug Fixes in Deploy**
 - Allows Setmore API calls to fail gracefully in the UI
