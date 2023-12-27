@@ -3,8 +3,8 @@
 
 ## Current Web Team
 [Kyle Porter](kporter@ztlartcc.org) - Webmaster  
-[Ian Cowan](icowan@ztlartcc.org) - Assistant Webmaster
-[Tyler Donia](null) - Developer
+[Ian Cowan](icowan@ztlartcc.org) - Assistant Webmaster  
+[Tyler Donia](null) - Developer  
 [Jacob Race](null) - Developer
 
 ## Contributing
