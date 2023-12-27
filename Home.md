@@ -4,8 +4,8 @@
 ## Current Web Team
 [Kyle Porter](kporter@ztlartcc.org) - Webmaster  
 [Ian Cowan](icowan@ztlartcc.org) - Assistant Webmaster
-[Tyler Donia] - Developer
-[Jacob Race] - Developer
+Tyler Donia - Developer
+Jacob Race - Developer
 
 ## Contributing
 We're excited that you're looking to contribute! There are a few ways that you can contribute, however we are not allowing public pull requests at this time.
