@@ -1,10 +1,9 @@
 # 01/08/2024 Deploy Log
-_Deploy Tag:_ `vX.X.X`
+_Deploy Tag:_ `v2024.01.08`
 
 **Stories Deployed**
 | Story        | PR        | Toggle |
 | ------------ | --------- | ------ |
-| [#StoryNumber](https://github.com/ZTL-ARTCC/Current_Website/issues/StoryNumber) | [#PRNumber](https://github.com/ZTL-ARTCC/Current_Website/pull/PRNumber) | `toggle_name` |
 | NOISS | [#418](https://github.com/ZTL-ARTCC/Current_Website/pull/418) | `realops` |
 | NOISS | [#424](https://github.com/ZTL-ARTCC/Current_Website/pull/424) |  |
 
