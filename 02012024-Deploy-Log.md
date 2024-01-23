@@ -4,10 +4,16 @@ _Deploy Tag:_ `vX.X.X`
 **Stories Deployed**
 | Story        | PR        | Toggle |
 | ------------ | --------- | ------ |
-| [#StoryNumber](https://github.com/ZTL-ARTCC/Current_Website/issues/StoryNumber) | [#PRNumber](https://github.com/ZTL-ARTCC/Current_Website/pull/PRNumber) | `toggle_name` |
+| [#428](https://github.com/ZTL-ARTCC/Current_Website/issues/428) | [#434](https://github.com/ZTL-ARTCC/Current_Website/pull/434) | NA |
+| [#429](https://github.com/ZTL-ARTCC/Current_Website/issues/429) | [#435](https://github.com/ZTL-ARTCC/Current_Website/pull/435) | NA |
 
 **Deploy Notes**
+- Implements required changes for GCAP and associated training order change
 
 **New Features in Deploy**
+- Complete refactor of roster and certification display
+- Updates Roster edit interface
+- Updates training ticket session IDs
+- Enhances solo cert API push to VATUSA
 
 **Bug Fixes in Deploy**
