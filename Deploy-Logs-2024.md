@@ -1,6 +1,7 @@
 # Deploy Logs 2024
 Deploys occur once a week on Mondays at 07:00 eastern time. Below is a list of logs for each deploy and each log will contain information for each deploy.
 
+* [02/05/2024](https://github.com/ZTL-ARTCC/Current_Website/wiki/02052024-Deploy-Log)
 * [02/01/2024 Special - GCAP Rollout](https://github.com/ZTL-ARTCC/Current_Website/wiki/02012024-Deploy-Log)
 * [01/29/2024](https://github.com/ZTL-ARTCC/Current_Website/wiki/01292024-Deploy-Log)
 * [01/15/2024](https://github.com/ZTL-ARTCC/Current_Website/wiki/01152024-Deploy-Log)
