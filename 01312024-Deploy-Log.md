@@ -1,5 +1,5 @@
 # 01/31/2024 Deploy Log (Special - GCAP Rollout)
-_Deploy Tag:_ `vX.X.X`
+_Deploy Tag:_ `v2024.01.31`
 
 **Stories Deployed**
 | Story        | PR        | Toggle |
