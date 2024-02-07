@@ -5,11 +5,19 @@ _Deploy Tag:_ `vX.X.X`
 | Story        | PR        | Toggle |
 | ------------ | --------- | ------ |
 | [#225](https://github.com/ZTL-ARTCC/Current_Website/issues/225) | [#436](https://github.com/ZTL-ARTCC/Current_Website/pull/436) | |
+| [#447](https://github.com/ZTL-ARTCC/Current_Website/issues/447) | [#449](https://github.com/ZTL-ARTCC/Current_Website/pull/449) | |
+| NOISS | [#454](https://github.com/ZTL-ARTCC/Current_Website/pull/454) | |
+| NOISS | [#456](https://github.com/ZTL-ARTCC/Current_Website/pull/456) | |
+| [#410](https://github.com/ZTL-ARTCC/Current_Website/issues/410) | [#441](https://github.com/ZTL-ARTCC/Current_Website/pull/441) | |
 
 **Deploy Notes**
 - Major changes to JS and CSS structure - ensure that cache is dumped!
 
 **New Features in Deploy**
 - Fully implements webpack mix into site
+- Removes Setmore integrations from codebase
+- Implements name privacy on public-facing roster
 
 **Bug Fixes in Deploy**
+- Cleans up multiple bugs from last week's roster and GCAP roll-out
+- Encourages browsers to download human-readable file formats from file browser instead of sending them to display
