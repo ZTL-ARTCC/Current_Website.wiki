@@ -8,7 +8,7 @@ _Deploy Tag:_ `vX.X.X`
 | [#447](https://github.com/ZTL-ARTCC/Current_Website/issues/447) | [#449](https://github.com/ZTL-ARTCC/Current_Website/pull/449) | |
 | NOISS | [#454](https://github.com/ZTL-ARTCC/Current_Website/pull/454) | |
 | NOISS | [#456](https://github.com/ZTL-ARTCC/Current_Website/pull/456) | |
-| [#410](https://github.com/ZTL-ARTCC/Current_Website/issues/410) | [#441](https://github.com/ZTL-ARTCC/Current_Website/pull/441) | |
+| [#410](https://github.com/ZTL-ARTCC/Current_Website/issues/410) | [#457](https://github.com/ZTL-ARTCC/Current_Website/pull/457) | |
 
 **Deploy Notes**
 - Major changes to JS and CSS structure - ensure that cache is dumped!
