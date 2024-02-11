@@ -11,6 +11,7 @@ _Deploy Tag:_ `vX.X.X`
 | [#410](https://github.com/ZTL-ARTCC/Current_Website/issues/410) | [#457](https://github.com/ZTL-ARTCC/Current_Website/pull/457) | |
 | NOISS | [#458](https://github.com/ZTL-ARTCC/Current_Website/pull/458) | |
 | NOISS | [#462](https://github.com/ZTL-ARTCC/Current_Website/pull/462) | |
+| NOISS | [#459](https://github.com/ZTL-ARTCC/Current_Website/pull/459) | |
 
 **Deploy Notes**
 - Major changes to JS and CSS structure - ensure that cache is dumped!
@@ -19,6 +20,7 @@ _Deploy Tag:_ `vX.X.X`
 - Fully implements webpack mix into site
 - Removes Setmore integrations from codebase
 - Implements name privacy on public-facing roster
+- Updates EA integrations
 
 **Bug Fixes in Deploy**
 - Cleans up multiple bugs from last week's roster and GCAP roll-out
