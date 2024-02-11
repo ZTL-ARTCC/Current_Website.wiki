@@ -10,6 +10,7 @@ _Deploy Tag:_ `vX.X.X`
 | NOISS | [#456](https://github.com/ZTL-ARTCC/Current_Website/pull/456) | |
 | [#410](https://github.com/ZTL-ARTCC/Current_Website/issues/410) | [#457](https://github.com/ZTL-ARTCC/Current_Website/pull/457) | |
 | NOISS | [#458](https://github.com/ZTL-ARTCC/Current_Website/pull/458) | |
+| NOISS | [#462](https://github.com/ZTL-ARTCC/Current_Website/pull/462) | |
 
 **Deploy Notes**
 - Major changes to JS and CSS structure - ensure that cache is dumped!
@@ -23,3 +24,4 @@ _Deploy Tag:_ `vX.X.X`
 - Cleans up multiple bugs from last week's roster and GCAP roll-out
 - Encourages browsers to download human-readable file formats from file browser instead of sending them to display
 - Corrects a bad variable in the roster blade that was causing an access problem
+- Fixes margin issue for 503 page
