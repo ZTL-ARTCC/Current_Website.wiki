@@ -12,6 +12,7 @@ _Deploy Tag:_ `vX.X.X`
 | NOISS | [#458](https://github.com/ZTL-ARTCC/Current_Website/pull/458) | |
 | NOISS | [#462](https://github.com/ZTL-ARTCC/Current_Website/pull/462) | |
 | NOISS | [#459](https://github.com/ZTL-ARTCC/Current_Website/pull/459) | |
+| [#397](https://github.com/ZTL-ARTCC/Current_Website/issues/397) | [#461](https://github.com/ZTL-ARTCC/Current_Website/pull/461) | |
 
 **Deploy Notes**
 - Major changes to JS and CSS structure - ensure that cache is dumped!
@@ -21,6 +22,7 @@ _Deploy Tag:_ `vX.X.X`
 - Removes Setmore integrations from codebase
 - Implements name privacy on public-facing roster
 - Updates EA integrations
+- Adds controller event participation and no-show tracking
 
 **Bug Fixes in Deploy**
 - Cleans up multiple bugs from last week's roster and GCAP roll-out
