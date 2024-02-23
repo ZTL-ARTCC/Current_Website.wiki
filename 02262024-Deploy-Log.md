@@ -10,7 +10,7 @@ _Deploy Tag:_ `vX.X.X`
 **Deploy Notes**
 
 **New Features in Deploy**
--Bump ckeditor/ckeditor from 4.20.1 to 4.24.0
+- Bump ckeditor/ckeditor from 4.20.1 to 4.24.0
 
 **Bug Fixes in Deploy**
 - Fixed capitalization for "TeamSpeak" across the website.
