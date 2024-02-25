@@ -14,8 +14,10 @@ _Deploy Tag:_ `vX.X.X`
 | [#471](https://github.com/ZTL-ARTCC/Current_Website/issues/471) | [#481](https://github.com/ZTL-ARTCC/Current_Website/pull/481) ||
 | [#228](https://github.com/ZTL-ARTCC/Current_Website/issues/228) | [#474](https://github.com/ZTL-ARTCC/Current_Website/pull/474) ||
 | NOISS | [#485](https://github.com/ZTL-ARTCC/Current_Website/pull/485) ||
+| NOISS | [#477](https://github.com/ZTL-ARTCC/Current_Website/pull/477) ||
 
 **Deploy Notes**
+- Removes two unused/orphaned blades
 
 **New Features in Deploy**
 - Bump ckeditor/ckeditor from 4.20.1 to 4.24.0
