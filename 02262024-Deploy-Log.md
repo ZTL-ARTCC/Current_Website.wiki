@@ -12,6 +12,8 @@ _Deploy Tag:_ `vX.X.X`
 | [#476](https://github.com/ZTL-ARTCC/Current_Website/issues/476) | [#479](https://github.com/ZTL-ARTCC/Current_Website/pull/479) ||
 | [#234](https://github.com/ZTL-ARTCC/Current_Website/issues/234) | [#480](https://github.com/ZTL-ARTCC/Current_Website/pull/480) | `realops` |
 | [#471](https://github.com/ZTL-ARTCC/Current_Website/issues/471) | [#481](https://github.com/ZTL-ARTCC/Current_Website/pull/481) ||
+| [#228](https://github.com/ZTL-ARTCC/Current_Website/issues/228) | [#474](https://github.com/ZTL-ARTCC/Current_Website/pull/474) ||
+| NOISS | [#485](https://github.com/ZTL-ARTCC/Current_Website/pull/485) ||
 
 **Deploy Notes**
 
@@ -26,3 +28,4 @@ _Deploy Tag:_ `vX.X.X`
 - Corrects airport search public routine, fixes weather API endpoint
 - Restores dashboard and stats page green/red color styles
 - Fixes bug that prevented staff role un-assignment
+- Removes buggy datetimepickers from event admin views
