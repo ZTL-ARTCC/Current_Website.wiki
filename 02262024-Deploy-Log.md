@@ -10,7 +10,7 @@ _Deploy Tag:_ `vX.X.X`
 | [#472](https://github.com/ZTL-ARTCC/Current_Website/issues/472) | [#475](https://github.com/ZTL-ARTCC/Current_Website/pull/475) ||
 | [#469](https://github.com/ZTL-ARTCC/Current_Website/issues/469) | [#478](https://github.com/ZTL-ARTCC/Current_Website/pull/478) ||
 | [#476](https://github.com/ZTL-ARTCC/Current_Website/issues/476) | [#479](https://github.com/ZTL-ARTCC/Current_Website/pull/479) ||
-| [#234](https://github.com/ZTL-ARTCC/Current_Website/issues/234) | [#480](https://github.com/ZTL-ARTCC/Current_Website/pull/480) ||
+| [#234](https://github.com/ZTL-ARTCC/Current_Website/issues/234) | [#480](https://github.com/ZTL-ARTCC/Current_Website/pull/480) | `realops` |
 | [#471](https://github.com/ZTL-ARTCC/Current_Website/issues/471) | [#481](https://github.com/ZTL-ARTCC/Current_Website/pull/481) ||
 
 **Deploy Notes**
