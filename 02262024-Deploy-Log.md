@@ -1,5 +1,5 @@
 # 02/26/2024 Deploy Log
-_Deploy Tag:_ `vX.X.X`
+_Deploy Tag:_ `v2024.02.27`
 
 **Stories Deployed**
 | Story        | PR        | Toggle |
