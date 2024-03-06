@@ -8,7 +8,7 @@ _Deploy Tag:_ `vX.X.X`
 | [#371](https://github.com/ZTL-ARTCC/Current_Website/issues/371) | [#491](https://github.com/ZTL-ARTCC/Current_Website/pull/491) | |
 | NOISS | [#489](https://github.com/ZTL-ARTCC/Current_Website/pull/489) | |
 | NOISS | [#490](https://github.com/ZTL-ARTCC/Current_Website/pull/490) | |
-| NOISS | [#493}(https://github.com/ZTL-ARTCC/Current_Website/pull/493) | |
+| NOISS | [#493](https://github.com/ZTL-ARTCC/Current_Website/pull/493) | |
 
 **Deploy Notes**
 * Upgrade to 8.3 prior to deploying
