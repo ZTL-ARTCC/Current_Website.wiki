@@ -6,11 +6,13 @@ _Deploy Tag:_ `vX.X.X`
 | ------------ | --------- | ------ |
 | NOISS | [#488](https://github.com/ZTL-ARTCC/Current_Website/pull/488) | |
 | [#371](https://github.com/ZTL-ARTCC/Current_Website/issues/371) | [#491](https://github.com/ZTL-ARTCC/Current_Website/pull/491) | |
-| NOISS | [#489](https://github.com/ZTL-ARTCC/Current_Website/pull/489) |  |
-| NOISS | [#490](https://github.com/ZTL-ARTCC/Current_Website/pull/490) |  |
+| NOISS | [#489](https://github.com/ZTL-ARTCC/Current_Website/pull/489) | |
+| NOISS | [#490](https://github.com/ZTL-ARTCC/Current_Website/pull/490) | |
+| NOISS | [#493}(https://github.com/ZTL-ARTCC/Current_Website/pull/493) | |
 
 **Deploy Notes**
 * Upgrade to 8.3 prior to deploying
+* Verify that no duplicate IDs exist in the `roster` database before deploying
 
 **New Features in Deploy**
 * Moves PHP version to 8.3
@@ -19,3 +21,4 @@ _Deploy Tag:_ `vX.X.X`
 **Bug Fixes in Deploy**
 * Corrects download attribute in internal file browser
 * Updates link to EA backend for training staff
+* Add primary key (id) to roster
