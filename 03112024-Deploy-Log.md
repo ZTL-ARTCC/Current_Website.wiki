@@ -9,6 +9,7 @@ _Deploy Tag:_ `vX.X.X`
 | NOISS | [#489](https://github.com/ZTL-ARTCC/Current_Website/pull/489) | |
 | NOISS | [#490](https://github.com/ZTL-ARTCC/Current_Website/pull/490) | |
 | NOISS | [#493](https://github.com/ZTL-ARTCC/Current_Website/pull/493) | |
+| [#463](https://github.com/ZTL-ARTCC/Current_Website/issues/463) | [#492](https://github.com/ZTL-ARTCC/Current_Website/pull/492) | |
 
 **Deploy Notes**
 * Upgrade to 8.3 prior to deploying
@@ -17,6 +18,7 @@ _Deploy Tag:_ `vX.X.X`
 **New Features in Deploy**
 * Moves PHP version to 8.3
 * Automatically update support events that have not been verified
+* Allow defining an email to use when loading the roster locally
 
 **Bug Fixes in Deploy**
 * Corrects download attribute in internal file browser
