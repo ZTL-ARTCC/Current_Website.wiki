@@ -25,3 +25,18 @@ protected function vatusaAuth($resourceOwner, $accessToken) {
 ```
 and replace `$res['email']` to `$resourceOwner->data->personal->email;`
 
+## Laratrust
+In order to give yourself webmaster permissions, you need to uncomment some code.
+- First, go to `routes > web.php`
+- At the bottom of the file, uncomment the Laratrust route.
+- Change the CID to your actual CID
+- The function should like this:
+```
+Route::get('/laratrust', function () {
+    $user = App\User::find("YOUR_ACTUAL_CID_HERE");
+
+    $user->attachRole('wm');
+});
+```
+- Start the application, and visit `/laratrust`
+- You won't see anything happen, but in the background you were given the `wm` role. You can now comment out the function again.
