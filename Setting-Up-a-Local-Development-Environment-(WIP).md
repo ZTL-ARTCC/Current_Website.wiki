@@ -1,6 +1,15 @@
 # Local Development Environment
 Welcome to the web team! In order to start development, you need to set up a local environment to work with. There are a few changes that need to be made to your code.
 
+## .env File
+After cloning the repository, you won't have any environment variables defined. To fix this, you need to:
+- Copy `.env.example` to `.env`
+- You'll need to have a redirect setup on the VATSIM Development OAuth Organization. I've already created one with the proper URL, however. If you want to create your own redirect, check [url]
+- Set `VATSIM_OAUTH_CLIENT` to `731`. This is because the ID of the OAuth Redirect is 731.
+- Set`VATSIM_OAUTH_SECRET` to `khIpZKoaOTCEgQfu7ZYFa2hr4knFU7E6bFGrjB1Y`, as the client secret of the redirect is such.
+- The last variable to set is `VATSIM_OAUTH_BASE` to `https://auth-dev.vatsim.net`, since this is the OAuth URL for VATSIM development.
+- Finally, run `php artisan key:generate` in your console. This will generate a key and automatically populate it in the `.env` variable. To confirm this, check the `APP_KEY` value in your `.env` file.
+
 ## RosterUpdate
 When your database is created, it has no data in it. In order to populate it, you need to run `php artisan RosterUpdate:UpdateRoster`. However, at first, this will not work. This is because as a developer, you do not have access to the VATSIM development API. To bypass this, you need to do the following:
 - Goto `Http > Controllers > Auth > LoginController.php`
