@@ -24,7 +24,7 @@ protected function vatusaAuth($resourceOwner, $accessToken) {
 ...
 }
 ```
-- Change `"YOUR_ACTUAL_CID_HERE" to be your CID.
+- Change `"YOUR_ACTUAL_CID_HERE"` to be your CID.
 - Scroll down in that same function to:
 ```
         $userstatuscheck->fname = $res['fname'];
