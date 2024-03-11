@@ -32,7 +32,7 @@ protected function vatusaAuth($resourceOwner, $accessToken) {
         $userstatuscheck->email = $res['email'];
         $userstatuscheck->rating_id = $res['rating'];
 ```
-and replace `$res['email']` to `$resourceOwner->data->personal->email;`
+and replace `$res['email'];` to `$resourceOwner->data->personal->email;`
 
 ## Laratrust
 In order to give yourself webmaster permissions, you need to uncomment some code.
