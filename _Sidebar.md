@@ -1,4 +1,5 @@
 # [ZTL ARTCC Website](https://github.com/ZTL-ARTCC/Current_Website/wiki)
+* [Setting Up a Local Development Environment (WIP)](https://github.com/ZTL-ARTCC/Current_Website/wiki/Setting-Up-a-Local-Development-Environment-(WIP))
 * [Ways of Working](https://github.com/ZTL-ARTCC/Current_Website/wiki/Ways-of-Working)
 * [Story Template](https://github.com/ZTL-ARTCC/Current_Website/wiki/Story-Template)
 * [How to Create Tags](https://github.com/ZTL-ARTCC/Current_Website/wiki/How-to-Create-Tags)
