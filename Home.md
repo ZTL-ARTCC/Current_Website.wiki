@@ -5,7 +5,7 @@
 [Kyle Porter](kporter@ztlartcc.org) - Webmaster  
 [Ian Cowan](icowan@ztlartcc.org) - Assistant Webmaster  
 [Tyler Donia](null) - Developer  
-[Jacob Race](null) - Developer
+[Jacob Race](null) - Developer  
 [Violet Lauro](https://github.com/VioletSnow08) - Developer
 
 ## Contributing
