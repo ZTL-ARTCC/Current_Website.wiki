@@ -6,6 +6,7 @@
 [Ian Cowan](icowan@ztlartcc.org) - Assistant Webmaster  
 [Tyler Donia](null) - Developer  
 [Jacob Race](null) - Developer
+[Violet Lauro](https://github.com/VioletSnow08) - Developer
 
 ## Contributing
 We're excited that you're looking to contribute! There are a few ways that you can contribute, however we are not allowing public pull requests at this time.
