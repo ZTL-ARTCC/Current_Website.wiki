@@ -17,6 +17,7 @@
 1. The story should be picked up for QA and reviewed and tested
     * The dev picking up the story for QA should reassign the story to themselves and move it into "QA" on the storyboard
     * The story should be tagged with the appropriate QA environment if it is deployed to one. Verify the selected QA environment is not in use before deploying to a QA environment [here](https://github.com/orgs/ZTL-ARTCC/projects/1/views/2). Don't forget to remove the tag when you have finished testing in the QA environment
+    * **ALL CODE MUST BE REVIEWED** by a member of the code review team. DO NOT review or merge PRs unless you are a member of the code review team.
 1. Once a review and QA testing is complete
     * Approve the PR
     * Move the story into "accepted"
