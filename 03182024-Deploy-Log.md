@@ -7,6 +7,7 @@ _Deploy Tag:_ `vX.X.X`
 | [#500](https://github.com/ZTL-ARTCC/Current_Website/issues/500) | [#501](https://github.com/ZTL-ARTCC/Current_Website/pull/501) | N/A |
 | NOISS | [#499](https://github.com/ZTL-ARTCC/Current_Website/pull/499) | N/A |
 | NOISS | [#509](https://github.com/ZTL-ARTCC/Current_Website/pull/509) | N/A |
+| [#506](https://github.com/ZTL-ARTCC/Current_Website/issues/506) | [#508](https://github.com/ZTL-ARTCC/Current_Website/pull/508) | N/A |
 
 **Deploy Notes**
 
@@ -14,3 +15,4 @@ _Deploy Tag:_ `vX.X.X`
 
 **Bug Fixes in Deploy**
 - Profile page will not crash if the EA database is not accessible
+- Fix searching by dates and times in realops
