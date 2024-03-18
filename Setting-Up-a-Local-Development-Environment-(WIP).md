@@ -5,8 +5,8 @@ Welcome to the web team! In order to start development, you need to set up a loc
 After cloning the repository, you won't have any environment variables defined. To fix this, you need to:
 - Copy `.env.example` to `.env`
 - You'll need to have a redirect setup on the VATSIM Development OAuth Organization. I've already created one with the proper URL, however. If you want to create your own redirect, check [url]
-- Set `VATSIM_OAUTH_CLIENT` to `731`. This is because the ID of the OAuth Redirect is 731.
-- Set`VATSIM_OAUTH_SECRET` to `khIpZKoaOTCEgQfu7ZYFa2hr4knFU7E6bFGrjB1Y`, as the client secret of the redirect is such.
+- Set `VATSIM_OAUTH_CLIENT` to `???`. This will be provided by the web team on request.
+- Set`VATSIM_OAUTH_SECRET` to `???`. This will be provided by the web team on request.
 - The last variable to set is `VATSIM_OAUTH_BASE` to `https://auth-dev.vatsim.net`, since this is the OAuth URL for VATSIM development.
 - Finally, run `php artisan key:generate` in your console. This will generate a key and automatically populate it in the `.env` variable. To confirm this, check the `APP_KEY` value in your `.env` file.
 
