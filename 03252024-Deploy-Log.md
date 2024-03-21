@@ -5,6 +5,7 @@ _Deploy Tag:_ `vX.X.X`
 | Story        | PR        | Toggle |
 | ------------ | --------- | ------ |
 | [#512](https://github.com/ZTL-ARTCC/Current_Website/issues/512) | [#516](https://github.com/ZTL-ARTCC/Current_Website/pull/516) |  |
+| NOISS | [#517](https://github.com/ZTL-ARTCC/Current_Website/pull/517) | |
 
 **Deploy Notes**
 
@@ -12,3 +13,4 @@ _Deploy Tag:_ `vX.X.X`
 
 **Bug Fixes in Deploy**
 * Corrects JS error in ramp status map
+* Fixes cache clearing in workflow when deploying
