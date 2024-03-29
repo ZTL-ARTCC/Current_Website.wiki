@@ -11,6 +11,7 @@ _Deploy Tag:_ `vX.X.X`
 | NOISS | [#521](https://github.com/ZTL-ARTCC/Current_Website/pull/521) | |
 | NOISS | [#524](https://github.com/ZTL-ARTCC/Current_Website/pull/524) | |
 | NOISS | [#522](https://github.com/ZTL-ARTCC/Current_Website/pull/522) | |
+| NOISS | [#525](https://github.com/ZTL-ARTCC/Current_Website/pull/525) | |
 
 **Deploy Notes**
 
@@ -23,3 +24,4 @@ _Deploy Tag:_ `vX.X.X`
 **Bug Fixes in Deploy**
 * Corrects JS error in ramp status map
 * Fixes cache clearing in workflow when deploying
+* Fixes CLT_DEL position ID for VATUSA ticket uploads
