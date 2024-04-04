@@ -5,6 +5,7 @@ _Deploy Tag:_ `vX.X.X`
 | Story        | PR        | Toggle |
 | ------------ | --------- | ------ |
 | NOISS | [#537](https://github.com/ZTL-ARTCC/Current_Website/pull/537) | `realops` |
+| [#515](https://github.com/ZTL-ARTCC/Current_Website/issues/515) | [https://github.com/ZTL-ARTCC/Current_Website/pull/534) | N/A |
 
 **Deploy Notes**
 
@@ -12,3 +13,4 @@ _Deploy Tag:_ `vX.X.X`
 * Added more images for the realops page
 
 **Bug Fixes in Deploy**
+* Parking gates on the "connecting" page of ATL pilot guide has been revamped 
