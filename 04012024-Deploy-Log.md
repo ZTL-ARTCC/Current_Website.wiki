@@ -4,10 +4,11 @@ _Deploy Tag:_ `vX.X.X`
 **Stories Deployed**
 | Story        | PR        | Toggle |
 | ------------ | --------- | ------ |
-| [#StoryNumber](https://github.com/ZTL-ARTCC/Current_Website/issues/StoryNumber) | [#PRNumber](https://github.com/ZTL-ARTCC/Current_Website/pull/PRNumber) | `toggle_name` |
+| NOISS | [#537](https://github.com/ZTL-ARTCC/Current_Website/pull/537) | `realops` |
 
 **Deploy Notes**
 
 **New Features in Deploy**
+* Added more images for the realops page
 
 **Bug Fixes in Deploy**
