@@ -1,4 +1,4 @@
-# 04/01/2024 Deploy Log
+# 04/08/2024 Deploy Log
 _Deploy Tag:_ `vX.X.X`
 
 **Stories Deployed**
@@ -10,7 +10,7 @@ _Deploy Tag:_ `vX.X.X`
 **Deploy Notes**
 
 **New Features in Deploy**
-* Added more images for the realops page
+* Added more airline logoss for the realops page
 
 **Bug Fixes in Deploy**
 * Parking gates on the "connecting" page of ATL pilot guide has been revamped 
