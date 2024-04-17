@@ -4,9 +4,10 @@ _Deploy Tag:_ `vX.X.X`
 **Stories Deployed**
 | Story        | PR        | Toggle |
 | ------------ | --------- | ------ |
-| [#StoryNumber](https://github.com/ZTL-ARTCC/Current_Website/issues/StoryNumber) | [#PRNumber](https://github.com/ZTL-ARTCC/Current_Website/pull/PRNumber) | `toggle_name` |
+| NOISS | [#553](https://github.com/ZTL-ARTCC/Current_Website/pull/553) | |
 
 **Deploy Notes**
+* Removes update times from the website
 
 **New Features in Deploy**
 
