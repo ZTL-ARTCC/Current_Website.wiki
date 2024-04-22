@@ -10,6 +10,7 @@ _Deploy Tag:_ `vX.X.X`
 | NOISS | [#559](https://github.com/ZTL-ARTCC/Current_Website/pull/559) | |
 | NOISS | [#560](https://github.com/ZTL-ARTCC/Current_Website/pull/560) | |
 | [#428](https://github.com/ZTL-ARTCC/Current_Website/issues/428) | [#543](https://github.com/ZTL-ARTCC/Current_Website/pull/543) | |
+| [#551](https://github.com/ZTL-ARTCC/Current_Website/issues/551) | [#555](https://github.com/ZTL-ARTCC/Current_Website/pull/555) | |
 
 **Deploy Notes**
 * Removes update times from the website
@@ -22,3 +23,4 @@ _Deploy Tag:_ `vX.X.X`
 
 **Bug Fixes in Deploy**
 * Updates CKEditor plugins to v39 to resolve a bug
+* Fixes solo cert push to VATUSA
