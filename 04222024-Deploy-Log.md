@@ -9,12 +9,14 @@ _Deploy Tag:_ `vX.X.X`
 | NOISS | [#558](https://github.com/ZTL-ARTCC/Current_Website/pull/558) | |
 | NOISS | [#559](https://github.com/ZTL-ARTCC/Current_Website/pull/559) | |
 | NOISS | [#560](https://github.com/ZTL-ARTCC/Current_Website/pull/560) | |
+| [#428](https://github.com/ZTL-ARTCC/Current_Website/issues/428) | [#543](https://github.com/ZTL-ARTCC/Current_Website/pull/543) | |
 
 **Deploy Notes**
 * Removes update times from the website
 * Offsets Laravel scheduled tasks to deconflict fire times
 
 **New Features in Deploy**
+* ATC booking feature and VATSIM booking API integration
 * Adds new ZTL baseline logo
 * Adds earth day logos for 22 April
 
