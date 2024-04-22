@@ -12,7 +12,7 @@ _Deploy Tag:_ `vX.X.X`
 
 **Deploy Notes**
 * Removes update times from the website
-* Offsets laravel scheduled tasks to deconflict fire times
+* Offsets Laravel scheduled tasks to deconflict fire times
 
 **New Features in Deploy**
 * Adds new ZTL baseline logo
