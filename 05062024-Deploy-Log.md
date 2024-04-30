@@ -11,6 +11,7 @@ _Deploy Tag:_ `vX.X.X`
 
 **Deploy Notes**
 - Remove OTS reports folder from server. OTS reports were archived and sent to TA by WM.
+- Add GOOGLE_SITE_KEY to environment variables
 
 **New Features in Deploy**
 - Prevents codeshares from being pulled in realops flightaware routine
