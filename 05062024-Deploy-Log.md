@@ -8,6 +8,7 @@ _Deploy Tag:_ `vX.X.X`
 | NOISS | [#563](https://github.com/ZTL-ARTCC/Current_Website/pull/563) |  |
 | [#561](https://github.com/ZTL-ARTCC/Current_Website/issues/561) | [#572](https://github.com/ZTL-ARTCC/Current_Website/pull/572) |  |
 | [#548](https://github.com/ZTL-ARTCC/Current_Website/issues/548) | [#570](https://github.com/ZTL-ARTCC/Current_Website/pull/570) |  |
+| [#564](https://github.com/ZTL-ARTCC/Current_Website/issues/564) | [#567](https://github.com/ZTL-ARTCC/Current_Website/pull/567) |  |
 
 **Deploy Notes**
 - Remove OTS reports folder from server. OTS reports were archived and sent to TA by WM.
@@ -18,5 +19,6 @@ _Deploy Tag:_ `vX.X.X`
 - Updates visitor policy statement on visitor application view
 - Remove OTS file uploads in OTS system
 - Updates legacy ZTL logos to new ZTL logo format
+- Implements name privacy on external statistics view
 
 **Bug Fixes in Deploy**
