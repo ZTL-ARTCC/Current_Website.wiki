@@ -11,6 +11,7 @@ _Deploy Tag:_ `vX.X.X`
 | [#564](https://github.com/ZTL-ARTCC/Current_Website/issues/564) | [#567](https://github.com/ZTL-ARTCC/Current_Website/pull/567) |  |
 | NOISS | [#568](https://github.com/ZTL-ARTCC/Current_Website/pull/568) |  |
 | [#549](https://github.com/ZTL-ARTCC/Current_Website/issues/549) | [#554](https://github.com/ZTL-ARTCC/Current_Website/pull/556) | `realops` |
+| [#546](https://github.com/ZTL-ARTCC/Current_Website/issues/546) | [#571](https://github.com/ZTL-ARTCC/Current_Website/pull/571) | `realops` |
 
 **Deploy Notes**
 - Remove OTS reports folder from server. OTS reports were archived and sent to TA by WM.
@@ -23,5 +24,6 @@ _Deploy Tag:_ `vX.X.X`
 - Updates legacy ZTL logos to new ZTL logo format
 - Implements name privacy on external statistics view
 - Renames realops route field to gate
+- Updates realops login sequence to separate realops login from controller login
 
 **Bug Fixes in Deploy**
