@@ -8,6 +8,8 @@ _Deploy Tag:_ `vX.X.X`
 | [#544](https://github.com/ZTL-ARTCC/Current_Website/issues/544) | [#579](https://github.com/ZTL-ARTCC/Current_Website/pull/579) | |
 
 **Deploy Notes**
+* While deploying to staging, #579 caused some migration issues
+  * This was resolved by manually running `php artisan migrate` on the machine (where the original deploy failed) and then rerunning the deploy
 
 **New Features in Deploy**
 * Implement queuing
