@@ -8,6 +8,7 @@ _Deploy Tag:_ `vX.X.X`
 | NOISS | [#578](https://github.com/ZTL-ARTCC/Current_Website/pull/578) | |
 | [#544](https://github.com/ZTL-ARTCC/Current_Website/issues/544) | [#579](https://github.com/ZTL-ARTCC/Current_Website/pull/579) | |
 | [#576](https://github.com/ZTL-ARTCC/Current_Website/issues/576) | [#577](https://github.com/ZTL-ARTCC/Current_Website/pull/577) | |
+| [#538](https://github.com/ZTL-ARTCC/Current_Website/issues/538) | [#569](https://github.com/ZTL-ARTCC/Current_Website/pull/569) | `realops` |
 
 **Deploy Notes**
 * While deploying to staging, #579 caused some migration issues
@@ -18,5 +19,6 @@ _Deploy Tag:_ `vX.X.X`
 * Create a UI to monitor background tasks
 * Add a command to reset the database
 * Added TZ indicator to ATC booking page
+* Realops pilots can now book more than 1 flight
 
 **Bug Fixes in Deploy**
