@@ -4,6 +4,7 @@ _Deploy Tag:_ `vX.X.X`
 **Stories Deployed**
 | Story        | PR        | Toggle |
 | ------------ | --------- | ------ |
+| NOISS | [#574](https://github.com/ZTL-ARTCC/Current_Website/pull/574) | |
 | NOISS | [#578](https://github.com/ZTL-ARTCC/Current_Website/pull/578) | |
 | [#544](https://github.com/ZTL-ARTCC/Current_Website/issues/544) | [#579](https://github.com/ZTL-ARTCC/Current_Website/pull/579) | |
 
@@ -14,5 +15,6 @@ _Deploy Tag:_ `vX.X.X`
 **New Features in Deploy**
 * Implement queuing
 * Create a UI to monitor background tasks
+* Add a command to reset the database
 
 **Bug Fixes in Deploy**
