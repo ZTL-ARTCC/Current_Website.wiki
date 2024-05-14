@@ -9,7 +9,6 @@ _Deploy Tag:_ `v2024.05.13`
 | [#544](https://github.com/ZTL-ARTCC/Current_Website/issues/544) | [#579](https://github.com/ZTL-ARTCC/Current_Website/pull/579) | |
 | [#576](https://github.com/ZTL-ARTCC/Current_Website/issues/576) | [#577](https://github.com/ZTL-ARTCC/Current_Website/pull/577) | |
 | [#538](https://github.com/ZTL-ARTCC/Current_Website/issues/538) | [#569](https://github.com/ZTL-ARTCC/Current_Website/pull/569) | `realops` |
-| [#464](https://github.com/ZTL-ARTCC/Current_Website/issues/464) | [#575](https://github.com/ZTL-ARTCC/Current_Website/pull/575) | |
 | NOISS | [#573](https://github.com/ZTL-ARTCC/Current_Website/pull/573) | |
 
 **Deploy Notes**
