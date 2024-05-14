@@ -10,6 +10,7 @@ _Deploy Tag:_ `vX.X.X`
 | [#576](https://github.com/ZTL-ARTCC/Current_Website/issues/576) | [#577](https://github.com/ZTL-ARTCC/Current_Website/pull/577) | |
 | [#538](https://github.com/ZTL-ARTCC/Current_Website/issues/538) | [#569](https://github.com/ZTL-ARTCC/Current_Website/pull/569) | `realops` |
 | [#464](https://github.com/ZTL-ARTCC/Current_Website/issues/464) | [#575](https://github.com/ZTL-ARTCC/Current_Website/pull/575) | |
+| NOISS | [#573](https://github.com/ZTL-ARTCC/Current_Website/pull/573) | |
 
 **Deploy Notes**
 * While deploying to staging, #579 caused some migration issues
@@ -23,3 +24,4 @@ _Deploy Tag:_ `vX.X.X`
 * Realops pilots can now book more than 1 flight
 
 **Bug Fixes in Deploy**
+* Fixes bugs in controller edit (saving certification changes and solo cert push)
