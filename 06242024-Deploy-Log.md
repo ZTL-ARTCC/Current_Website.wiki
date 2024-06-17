@@ -6,10 +6,12 @@ _Deploy Tag:_ `vX.X.X`
 | ------------ | --------- | ------ |
 | [#414](https://github.com/ZTL-ARTCC/Current_Website/issues/414) | [#566](https://github.com/ZTL-ARTCC/Current_Website/pull/566) | |
 | [#583](https://github.com/ZTL-ARTCC/Current_Website/issues/583) | [#587](https://github.com/ZTL-ARTCC/Current_Website/pull/587) | |
+| NOISS | [#589](https://github.com/ZTL-ARTCC/Current_Website/pull/589) | |
 
 **Deploy Notes**
 - Check server PHP version 8.3 or higher
 - Updates Laravel framework baseline to 11x
+- Bump ws from 8.16.0 to 8.17.1 (dependabot)
 
 **New Features in Deploy**
 
