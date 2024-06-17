@@ -5,7 +5,7 @@ _Deploy Tag:_ `vX.X.X`
 | Story        | PR        | Toggle |
 | ------------ | --------- | ------ |
 | NOISS | [#585](https://github.com/ZTL-ARTCC/Current_Website/pull/585) | |
-| [#StoryNumber](https://github.com/ZTL-ARTCC/Current_Website/issues/StoryNumber) | [#PRNumber](https://github.com/ZTL-ARTCC/Current_Website/pull/PRNumber) | `toggle_name` |
+| NOISS | [#586](https://github.com/ZTL-ARTCC/Current_Website/pull/586) | |
 
 **Deploy Notes**
 - Bump braces from 3.0.2 to 3.0.3
@@ -13,3 +13,4 @@ _Deploy Tag:_ `vX.X.X`
 **New Features in Deploy**
 
 **Bug Fixes in Deploy**
+- Corrects several bugs associated with last week's Spatie HTML builder roll-out
