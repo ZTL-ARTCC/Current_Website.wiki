@@ -8,6 +8,7 @@ _Deploy Tag:_ `vX.X.X`
 | [#583](https://github.com/ZTL-ARTCC/Current_Website/issues/583) | [#587](https://github.com/ZTL-ARTCC/Current_Website/pull/587) | |
 | NOISS | [#589](https://github.com/ZTL-ARTCC/Current_Website/pull/589) | |
 | NOISS | [#590](https://github.com/ZTL-ARTCC/Current_Website/pull/590) | |
+| NOISS | [#591](https://github.com/ZTL-ARTCC/Current_Website/pull/591) | |
 
 **Deploy Notes**
 - Check server PHP version 8.3 or higher
@@ -19,3 +20,4 @@ _Deploy Tag:_ `vX.X.X`
 **Bug Fixes in Deploy**
 - Removes roles from staff that are no longer on the roster and prevents them from showing up on the staff view
 - Corrects several typos in the realops blade (Spatie update)
+- Updates local dev environment role assignment to Laratrust 8x standard
