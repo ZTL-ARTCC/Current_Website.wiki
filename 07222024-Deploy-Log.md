@@ -4,7 +4,7 @@ _Deploy Tag:_ `vX.X.X`
 **Stories Deployed**
 | Story        | PR        | Toggle |
 | ------------ | --------- | ------ |
-| [#StoryNumber](https://github.com/ZTL-ARTCC/Current_Website/issues/StoryNumber) | [#PRNumber](https://github.com/ZTL-ARTCC/Current_Website/pull/PRNumber) | `toggle_name` |
+| [#588](https://github.com/ZTL-ARTCC/Current_Website/issues/588) | [#596](https://github.com/ZTL-ARTCC/Current_Website/pull/596) | |
 | NOISS | [#593](https://github.com/ZTL-ARTCC/Current_Website/pull/593) | |
 | NOISS | [#594](https://github.com/ZTL-ARTCC/Current_Website/pull/594) | |
 | NOISS | [#595](https://github.com/ZTL-ARTCC/Current_Website/pull/595) | |
@@ -15,5 +15,7 @@ _Deploy Tag:_ `vX.X.X`
 **New Features in Deploy**
 - Paginate events view to fix long load times
 - Refactor dashboard awards and scenery views
+- Adds Laratrust panel access for WM & AWM
+
 **Bug Fixes in Deploy**
 - Fixes closure bug in emailer blade
