@@ -9,6 +9,7 @@ _Deploy Tag:_ `vX.X.X`
 | NOISS | [#594](https://github.com/ZTL-ARTCC/Current_Website/pull/594) | |
 | NOISS | [#595](https://github.com/ZTL-ARTCC/Current_Website/pull/595) | |
 | NOISS | [#599](https://github.com/ZTL-ARTCC/Current_Website/pull/599) | |
+| [#453](https://github.com/ZTL-ARTCC/Current_Website/issues/453) | [#597](https://github.com/ZTL-ARTCC/Current_Website/pull/597) | |
 
 **Deploy Notes**
 
@@ -16,6 +17,7 @@ _Deploy Tag:_ `vX.X.X`
 - Paginate events view to fix long load times
 - Refactor dashboard awards and scenery views
 - Adds Laratrust panel access for WM & AWM
+- Automated training reminder emails task
 
 **Bug Fixes in Deploy**
 - Fixes closure bug in emailer blade
