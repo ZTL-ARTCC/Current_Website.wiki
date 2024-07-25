@@ -5,10 +5,12 @@ _Deploy Tag:_ `vX.X.X`
 | Story        | PR        | Toggle |
 | ------------ | --------- | ------ |
 | [#370](https://github.com/ZTL-ARTCC/Current_Website/issues/370) | [#605](https://github.com/ZTL-ARTCC/Current_Website/pull/605) ||
+| [#601](https://github.com/ZTL-ARTCC/Current_Website/issues/601) | [#602](https://github.com/ZTL-ARTCC/Current_Website/pull/602) ||
 
 **Deploy Notes**
 
 **New Features in Deploy**
-* Added support for event denylist
+* Added support for event denylist.
+* Add a placeholder banner to event view.
 
 **Bug Fixes in Deploy**
