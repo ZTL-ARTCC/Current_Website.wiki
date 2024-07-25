@@ -11,6 +11,6 @@ _Deploy Tag:_ `vX.X.X`
 
 **New Features in Deploy**
 * Added support for event denylist.
-* Add a placeholder banner to event view.
 
 **Bug Fixes in Deploy**
+* Add a placeholder banner to event view if URL or path invalid.
