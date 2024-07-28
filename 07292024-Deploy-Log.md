@@ -6,6 +6,8 @@ _Deploy Tag:_ `vX.X.X`
 | ------------ | --------- | ------ |
 | [#370](https://github.com/ZTL-ARTCC/Current_Website/issues/370) | [#605](https://github.com/ZTL-ARTCC/Current_Website/pull/605) ||
 | [#601](https://github.com/ZTL-ARTCC/Current_Website/issues/601) | [#602](https://github.com/ZTL-ARTCC/Current_Website/pull/602) ||
+| NOISS | [#609](https://github.com/ZTL-ARTCC/Current_Website/pull/609) ||
+| [#607](https://github.com/ZTL-ARTCC/Current_Website/issues/607) | [#612](https://github.com/ZTL-ARTCC/Current_Website/pull/612) ||
 
 **Deploy Notes**
 
@@ -14,3 +16,7 @@ _Deploy Tag:_ `vX.X.X`
 
 **Bug Fixes in Deploy**
 * Add a placeholder banner to event view if URL or path invalid.
+* Fix copy-to-clipboard
+
+**Other**
+* Removes old ZJX/ZHU visit agreement sync
