@@ -1,5 +1,5 @@
 # 07/29/2024 Deploy Log
-_Deploy Tag:_ `vX.X.X`
+_Deploy Tag:_ `v2024.07.29`
 
 **Stories Deployed**
 | Story        | PR        | Toggle |
@@ -9,12 +9,14 @@ _Deploy Tag:_ `vX.X.X`
 | NOISS | [#609](https://github.com/ZTL-ARTCC/Current_Website/pull/609) ||
 | [#607](https://github.com/ZTL-ARTCC/Current_Website/issues/607) | [#612](https://github.com/ZTL-ARTCC/Current_Website/pull/612) ||
 | NOISS | [#614](https://github.com/ZTL-ARTCC/Current_Website/pull/614) ||
+| [#619](https://github.com/ZTL-ARTCC/Current_Website/issues/619) | [#620](https://github.com/ZTL-ARTCC/Current_Website/pull/620) ||
 
 **Deploy Notes**
 
 **New Features in Deploy**
 * Added support for event denylist.
 * EA integrations updated to support EA v1.5.0
+* Updates visitor email templates
 
 **Bug Fixes in Deploy**
 * Add a placeholder banner to event view if URL or path invalid.
