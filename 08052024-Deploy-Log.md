@@ -4,10 +4,11 @@ _Deploy Tag:_ `vX.X.X`
 **Stories Deployed**
 | Story        | PR        | Toggle |
 | ------------ | --------- | ------ |
-| [#StoryNumber](https://github.com/ZTL-ARTCC/Current_Website/issues/StoryNumber) | [#PRNumber](https://github.com/ZTL-ARTCC/Current_Website/pull/PRNumber) | `toggle_name` |
+| [#581](https://github.com/ZTL-ARTCC/Current_Website/issues/581) | [#582](https://github.com/ZTL-ARTCC/Current_Website/pull/582) | |
 
 **Deploy Notes**
 
 **New Features in Deploy**
+- Automates release and tag process during deployment
 
 **Bug Fixes in Deploy**
