@@ -4,10 +4,13 @@ _Deploy Tag:_ `vX.X.X`
 **Stories Deployed**
 | Story        | PR        | Toggle |
 | ------------ | --------- | ------ |
-| [#StoryNumber](https://github.com/ZTL-ARTCC/Current_Website/issues/StoryNumber) | [#PRNumber](https://github.com/ZTL-ARTCC/Current_Website/pull/PRNumber) | `toggle_name` |
+| [#466](https://github.com/ZTL-ARTCC/Current_Website/issues/466) | [#598](https://github.com/ZTL-ARTCC/Current_Website/pull/598) | |
+| NOISS | [#623](https://github.com/ZTL-ARTCC/Current_Website/pull/623) | |
 
 **Deploy Notes**
 
 **New Features in Deploy**
+* Updates controller stats and purge tool to display quarterly stats
 
 **Bug Fixes in Deploy**
+* Fixes several bugs in the event signup view that are preventing JS execution
