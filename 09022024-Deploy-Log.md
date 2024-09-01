@@ -10,6 +10,7 @@ _Deploy Tag:_ `vX.X.X`
 | NOISS | [#630](https://github.com/ZTL-ARTCC/Current_Website/pull/630) | |
 | NOISS | [#622](https://github.com/ZTL-ARTCC/Current_Website/pull/622) | |
 | [#626](https://github.com/ZTL-ARTCC/Current_Website/issues/626) | [#628](https://github.com/ZTL-ARTCC/Current_Website/pull/628) | |
+| NOISS | [#632](https://github.com/ZTL-ARTCC/Current_Website/pull/632) | |
 
 **Deploy Notes**
 
@@ -17,6 +18,7 @@ _Deploy Tag:_ `vX.X.X`
 * Updates controller stats and purge tool to display quarterly stats
 * Add ability to update discord roles from profile page
 * Adds validation to event start/end time fields
+* Bump webpack from 5.91.0 to 5.94.0
 
 **Bug Fixes in Deploy**
 * Fixes several bugs in the event signup view that are preventing JS execution
