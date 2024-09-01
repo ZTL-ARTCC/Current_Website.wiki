@@ -13,6 +13,7 @@ _Deploy Tag:_ `vX.X.X`
 | NOISS | [#632](https://github.com/ZTL-ARTCC/Current_Website/pull/632) | |
 | NOISS | [#633](https://github.com/ZTL-ARTCC/Current_Website/pull/633) | |
 | NOISS | [#635](https://github.com/ZTL-ARTCC/Current_Website/pull/635) | |
+| NOISS | [#634](https://github.com/ZTL-ARTCC/Current_Website/pull/634) | |
 
 **Deploy Notes**
 
@@ -23,6 +24,7 @@ _Deploy Tag:_ `vX.X.X`
 * Bump webpack from 5.91.0 to 5.94.0
 * Bump micromatch from 4.0.5 to 4.0.8
 * Bump elliptic from 6.5.5 to 6.5.7
+* Bump axios from 1.6.8 to 1.7.4
 
 **Bug Fixes in Deploy**
 * Fixes several bugs in the event signup view that are preventing JS execution
