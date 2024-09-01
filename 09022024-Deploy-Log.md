@@ -11,6 +11,7 @@ _Deploy Tag:_ `vX.X.X`
 | NOISS | [#622](https://github.com/ZTL-ARTCC/Current_Website/pull/622) | |
 | [#626](https://github.com/ZTL-ARTCC/Current_Website/issues/626) | [#628](https://github.com/ZTL-ARTCC/Current_Website/pull/628) | |
 | NOISS | [#632](https://github.com/ZTL-ARTCC/Current_Website/pull/632) | |
+| NOISS | [#633](https://github.com/ZTL-ARTCC/Current_Website/pull/633) | |
 
 **Deploy Notes**
 
@@ -19,6 +20,7 @@ _Deploy Tag:_ `vX.X.X`
 * Add ability to update discord roles from profile page
 * Adds validation to event start/end time fields
 * Bump webpack from 5.91.0 to 5.94.0
+* Bump micromatch from 4.0.5 to 4.0.8
 
 **Bug Fixes in Deploy**
 * Fixes several bugs in the event signup view that are preventing JS execution
