@@ -14,6 +14,7 @@ _Deploy Tag:_ `vX.X.X`
 | NOISS | [#633](https://github.com/ZTL-ARTCC/Current_Website/pull/633) | |
 | NOISS | [#635](https://github.com/ZTL-ARTCC/Current_Website/pull/635) | |
 | NOISS | [#634](https://github.com/ZTL-ARTCC/Current_Website/pull/634) | |
+| [#618](https://github.com/ZTL-ARTCC/Current_Website/issues/618) | [#627](https://github.com/ZTL-ARTCC/Current_Website/pull/627) | |
 
 **Deploy Notes**
 
@@ -25,6 +26,7 @@ _Deploy Tag:_ `vX.X.X`
 * Bump micromatch from 4.0.5 to 4.0.8
 * Bump elliptic from 6.5.5 to 6.5.7
 * Bump axios from 1.6.8 to 1.7.4
+* Added movement and score fields to training tickets
 
 **Bug Fixes in Deploy**
 * Fixes several bugs in the event signup view that are preventing JS execution
