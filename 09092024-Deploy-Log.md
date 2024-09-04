@@ -4,6 +4,7 @@ _Deploy Tag:_ `vX.X.X`
 **Stories Deployed**
 | Story        | PR        | Toggle |
 | ------------ | --------- | ------ |
+| NOISS | [#636](https://github.com/ZTL-ARTCC/Current_Website/pull/636) | |
 | [#StoryNumber](https://github.com/ZTL-ARTCC/Current_Website/issues/StoryNumber) | [#PRNumber](https://github.com/ZTL-ARTCC/Current_Website/pull/PRNumber) | `toggle_name` |
 
 **Deploy Notes**
@@ -11,3 +12,5 @@ _Deploy Tag:_ `vX.X.X`
 **New Features in Deploy**
 
 **Bug Fixes in Deploy**
+* Corrects an error in the visitor update routine discord_id
+* Adds spacing after the discord update button in the profile view
