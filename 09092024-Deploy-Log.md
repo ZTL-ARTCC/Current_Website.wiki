@@ -6,9 +6,10 @@ _Deploy Tag:_ `vX.X.X`
 | ------------ | --------- | ------ |
 | NOISS | [#636](https://github.com/ZTL-ARTCC/Current_Website/pull/636) | |
 | NOISS | [#638](https://github.com/ZTL-ARTCC/Current_Website/pull/638) | |
-| [#StoryNumber](https://github.com/ZTL-ARTCC/Current_Website/issues/StoryNumber) | [#PRNumber](https://github.com/ZTL-ARTCC/Current_Website/pull/PRNumber) | `toggle_name` |
+| [#321](https://github.com/ZTL-ARTCC/Current_Website/issues/321) | [#639](https://github.com/ZTL-ARTCC/Current_Website/pull/639) | |
 
 **Deploy Notes**
+* Automatic generation of events statistics reports and generates a report for event staff
 
 **New Features in Deploy**
 
