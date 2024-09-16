@@ -9,6 +9,8 @@ _Deploy Tag:_ `vX.X.X`
 | NOISS | [#647](https://github.com/ZTL-ARTCC/Current_Website/pull/647) | |
 | NOISS | [#649](https://github.com/ZTL-ARTCC/Current_Website/pull/649) | |
 | NOISS | [#654](https://github.com/ZTL-ARTCC/Current_Website/pull/654) | |
+| NOISS | [#652](https://github.com/ZTL-ARTCC/Current_Website/pull/652) | |
+| NOISS | [#653](https://github.com/ZTL-ARTCC/Current_Website/pull/653) | |
 
 **Deploy Notes**
 
@@ -16,6 +18,8 @@ _Deploy Tag:_ `vX.X.X`
 * Implements automated console command testing
 * Adds cache tags so user's cache will be automatically busted when we change asset files
 * Adds the AGPL 3.0 license to the project
+* Allows the ReCaptcha to fail on local for testing
 
 **Bug Fixes in Deploy**
 * Corrects several bugs associated with training stats rollout
+* Correct a typo in the edit realops flight form
