@@ -8,6 +8,7 @@ _Deploy Tag:_ `vX.X.X`
 | NOISS | [#648](https://github.com/ZTL-ARTCC/Current_Website/pull/648) | N/A |
 | NOISS | [#647](https://github.com/ZTL-ARTCC/Current_Website/pull/647) | |
 | NOISS | [#649](https://github.com/ZTL-ARTCC/Current_Website/pull/649) | |
+| NOISS | [#654](https://github.com/ZTL-ARTCC/Current_Website/pull/654) | |
 
 **Deploy Notes**
 
