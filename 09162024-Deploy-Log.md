@@ -6,6 +6,7 @@ _Deploy Tag:_ `vX.X.X`
 | ------------ | --------- | ------ |
 | [#610](https://github.com/ZTL-ARTCC/Current_Website/issues/610) | [#611](https://github.com/ZTL-ARTCC/Current_Website/pull/611) | |
 | NOISS | [#648](https://github.com/ZTL-ARTCC/Current_Website/pull/648) | N/A |
+| NOISS | [#647](https://github.com/ZTL-ARTCC/Current_Website/pull/647) | |
 
 **Deploy Notes**
 
@@ -14,3 +15,4 @@ _Deploy Tag:_ `vX.X.X`
 * Adds cache tags so user's cache will be automatically busted when we change asset files
 
 **Bug Fixes in Deploy**
+* Corrects several bugs associated with training stats rollout
