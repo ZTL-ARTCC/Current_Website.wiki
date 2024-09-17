@@ -4,10 +4,11 @@ _Deploy Tag:_ `vX.X.X`
 **Stories Deployed**
 | Story        | PR        | Toggle |
 | ------------ | --------- | ------ |
-| [#StoryNumber](https://github.com/ZTL-ARTCC/Current_Website/issues/StoryNumber) | [#PRNumber](https://github.com/ZTL-ARTCC/Current_Website/pull/PRNumber) | `toggle_name` |
+| [#616](https://github.com/ZTL-ARTCC/Current_Website/issues/616) | [#656](https://github.com/ZTL-ARTCC/Current_Website/pull/656) | |
 
 **Deploy Notes**
 
 **New Features in Deploy**
+* Drafting of training tickets
 
 **Bug Fixes in Deploy**
