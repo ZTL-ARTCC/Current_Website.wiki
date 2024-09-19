@@ -6,11 +6,13 @@ _Deploy Tag:_ `vX.X.X`
 | ------------ | --------- | ------ |
 | [#616](https://github.com/ZTL-ARTCC/Current_Website/issues/616) | [#656](https://github.com/ZTL-ARTCC/Current_Website/pull/656) | |
 | NOISS | [#657](https://github.com/ZTL-ARTCC/Current_Website/pull/657) | |
+| [#580](https://github.com/ZTL-ARTCC/Current_Website/issues/580) | [#644](https://github.com/ZTL-ARTCC/Current_Website/pull/644) | |
 
 **Deploy Notes**
 * Bump serve-static and express [dependabot]
 
 **New Features in Deploy**
 * Drafting of training tickets
+* Asynchronous email sending
 
 **Bug Fixes in Deploy**
