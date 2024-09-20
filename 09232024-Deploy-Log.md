@@ -7,6 +7,7 @@ _Deploy Tag:_ `vX.X.X`
 | [#616](https://github.com/ZTL-ARTCC/Current_Website/issues/616) | [#656](https://github.com/ZTL-ARTCC/Current_Website/pull/656) | |
 | NOISS | [#657](https://github.com/ZTL-ARTCC/Current_Website/pull/657) | |
 | [#580](https://github.com/ZTL-ARTCC/Current_Website/issues/580) | [#644](https://github.com/ZTL-ARTCC/Current_Website/pull/644) | |
+| [#655](https://github.com/ZTL-ARTCC/Current_Website/issues/655) | [#664](https://github.com/ZTL-ARTCC/Current_Website/pull/664) | |
 
 **Deploy Notes**
 * Bump serve-static and express [dependabot]
@@ -16,3 +17,4 @@ _Deploy Tag:_ `vX.X.X`
 * Asynchronous email sending
 
 **Bug Fixes in Deploy**
+* Fix realops create flight not working
