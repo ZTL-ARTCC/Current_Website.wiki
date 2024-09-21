@@ -12,6 +12,7 @@ _Deploy Tag:_ `vX.X.X`
 
 **Deploy Notes**
 * Bump serve-static and express [dependabot]
+* Ensure that environment variable `MAIL_FROM_DOMAIN` is set and cached appropriately
 
 **New Features in Deploy**
 * Drafting of training tickets
