@@ -9,6 +9,7 @@ _Deploy Tag:_ `vX.X.X`
 | [#580](https://github.com/ZTL-ARTCC/Current_Website/issues/580) | [#644](https://github.com/ZTL-ARTCC/Current_Website/pull/644) | |
 | [#655](https://github.com/ZTL-ARTCC/Current_Website/issues/655) | [#664](https://github.com/ZTL-ARTCC/Current_Website/pull/664) | |
 | NOISS | [#663](https://github.com/ZTL-ARTCC/Current_Website/pull/663) | |
+| [#603](https://github.com/ZTL-ARTCC/Current_Website/issues/603) | [#651](https://github.com/ZTL-ARTCC/Current_Website/pull/651) | |
 
 **Deploy Notes**
 * Bump serve-static and express [dependabot]
@@ -17,6 +18,7 @@ _Deploy Tag:_ `vX.X.X`
 **New Features in Deploy**
 * Drafting of training tickets
 * Asynchronous email sending
+* Create live event information views
 
 **Bug Fixes in Deploy**
 * Fix realops create flight not working
