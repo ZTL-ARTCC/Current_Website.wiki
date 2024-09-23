@@ -10,6 +10,7 @@ _Deploy Tag:_ `vX.X.X`
 | [#655](https://github.com/ZTL-ARTCC/Current_Website/issues/655) | [#664](https://github.com/ZTL-ARTCC/Current_Website/pull/664) | |
 | NOISS | [#663](https://github.com/ZTL-ARTCC/Current_Website/pull/663) | |
 | [#603](https://github.com/ZTL-ARTCC/Current_Website/issues/603) | [#651](https://github.com/ZTL-ARTCC/Current_Website/pull/651) | |
+| NOISS | [#665](https://github.com/ZTL-ARTCC/Current_Website/pull/665) | |
 
 **Deploy Notes**
 * Bump serve-static and express [dependabot]
