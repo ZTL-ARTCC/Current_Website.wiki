@@ -5,10 +5,14 @@ _Deploy Tag:_ `vX.X.X`
 | Story        | PR        | Toggle |
 | ------------ | --------- | ------ |
 | [#641](https://github.com/ZTL-ARTCC/Current_Website/issues/641) | [#676](https://github.com/ZTL-ARTCC/Current_Website/pull/676) ||
+| NOISS | [#673](https://github.com/ZTL-ARTCC/Current_Website/pull/673) | |
+| NOISS | [#675](https://github.com/ZTL-ARTCC/Current_Website/pull/675) | |
 
 **Deploy Notes**
 
 **New Features in Deploy**
+* Adds helper for training method in trainer feedback
 
 **Bug Fixes in Deploy**
 * Fix realops export routine not working.
+* Prevents students from being able to view draft tickets
