@@ -8,6 +8,7 @@ _Deploy Tag:_ `vX.X.X`
 | NOISS | [#682](https://github.com/ZTL-ARTCC/Current_Website/pull/682) | |
 | NOISS | [#680](https://github.com/ZTL-ARTCC/Current_Website/pull/680) | |
 | [#540](https://github.com/ZTL-ARTCC/Current_Website/issues/540), [#541](https://github.com/ZTL-ARTCC/Current_Website/issues/541) | [#650](https://github.com/ZTL-ARTCC/Current_Website/pull/650) | `realops` |
+| NOISS | [#666](https://github.com/ZTL-ARTCC/Current_Website/pull/666) | |
 
 **Deploy Notes**
 
@@ -15,6 +16,7 @@ _Deploy Tag:_ `vX.X.X`
 * Bump phpoffice/phpspreadsheet from 1.29.1 to 1.29.2
 * Bump cookie and express
 * Adds callsigns and enhanced regional carrier support to Realops system
+* Automated browser testing via Laravel Dusk
 
 **Bug Fixes in Deploy**
 * Fix training reminder emails
