@@ -9,6 +9,7 @@ _Deploy Tag:_ `vX.X.X`
 | NOISS | [#680](https://github.com/ZTL-ARTCC/Current_Website/pull/680) | |
 | [#540](https://github.com/ZTL-ARTCC/Current_Website/issues/540), [#541](https://github.com/ZTL-ARTCC/Current_Website/issues/541) | [#650](https://github.com/ZTL-ARTCC/Current_Website/pull/650) | `realops` |
 | NOISS | [#666](https://github.com/ZTL-ARTCC/Current_Website/pull/666) | |
+| NOISS | [#679](https://github.com/ZTL-ARTCC/Current_Website/pull/679) | |
 
 **Deploy Notes**
 
@@ -21,3 +22,4 @@ _Deploy Tag:_ `vX.X.X`
 **Bug Fixes in Deploy**
 * Fix training reminder emails
 * Repairs FlightawareImport pipeline
+* Fix scheduling TZ issues on profile page
