@@ -4,10 +4,11 @@ _Deploy Tag:_ `vX.X.X`
 **Stories Deployed**
 | Story        | PR        | Toggle |
 | ------------ | --------- | ------ |
-| [#StoryNumber](https://github.com/ZTL-ARTCC/Current_Website/issues/StoryNumber) | [#PRNumber](https://github.com/ZTL-ARTCC/Current_Website/pull/PRNumber) | `toggle_name` |
+| [#613](https://github.com/ZTL-ARTCC/Current_Website/issues/613) | [#677](https://github.com/ZTL-ARTCC/Current_Website/pull/677) | |
 
 **Deploy Notes**
 
 **New Features in Deploy**
+* Restrict observers from scheduling training sessions until onboarding is complete
 
 **Bug Fixes in Deploy**
