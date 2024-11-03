@@ -4,10 +4,11 @@ _Deploy Tag:_ `vX.X.X`
 **Stories Deployed**
 | Story        | PR        | Toggle |
 | ------------ | --------- | ------ |
-| [#StoryNumber](https://github.com/ZTL-ARTCC/Current_Website/issues/StoryNumber) | [#PRNumber](https://github.com/ZTL-ARTCC/Current_Website/pull/PRNumber) | `toggle_name` |
+| NOISS | [#690](https://github.com/ZTL-ARTCC/Current_Website/pull/690) | |
 
 **Deploy Notes**
 
 **New Features in Deploy**
 
 **Bug Fixes in Deploy**
+- Bump elliptic from 6.5.7 to 6.6.0
