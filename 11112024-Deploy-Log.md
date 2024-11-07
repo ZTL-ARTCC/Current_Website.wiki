@@ -6,6 +6,7 @@ _Deploy Tag:_ `vX.X.X`
 | ------------ | --------- | ------ |
 | NOISS | [#690](https://github.com/ZTL-ARTCC/Current_Website/pull/690) | |
 | NOISS | [#691](https://github.com/ZTL-ARTCC/Current_Website/pull/691) | |
+| NOISS | [#692](https://github.com/ZTL-ARTCC/Current_Website/pull/692) | |
 
 **Deploy Notes**
 
@@ -16,3 +17,4 @@ _Deploy Tag:_ `vX.X.X`
 **Update Dependencies**
 - Bump elliptic from 6.5.7 to 6.6.0
 - Bump symfony/http-foundation from 7.1.1 to 7.1.7
+- Bump symfony/process from 7.1.1 to 7.1.7
