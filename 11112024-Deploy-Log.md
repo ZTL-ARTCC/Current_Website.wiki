@@ -5,10 +5,14 @@ _Deploy Tag:_ `vX.X.X`
 | Story        | PR        | Toggle |
 | ------------ | --------- | ------ |
 | NOISS | [#690](https://github.com/ZTL-ARTCC/Current_Website/pull/690) | |
+| NOISS | [#691](https://github.com/ZTL-ARTCC/Current_Website/pull/691) | |
 
 **Deploy Notes**
 
 **New Features in Deploy**
 
 **Bug Fixes in Deploy**
+
+**Update Dependencies**
 - Bump elliptic from 6.5.7 to 6.6.0
+- Bump symfony/http-foundation from 7.1.1 to 7.1.7
