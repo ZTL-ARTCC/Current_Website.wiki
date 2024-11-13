@@ -7,10 +7,12 @@ _Deploy Tag:_ `vX.X.X`
 | NOISS | [#690](https://github.com/ZTL-ARTCC/Current_Website/pull/690) | |
 | NOISS | [#691](https://github.com/ZTL-ARTCC/Current_Website/pull/691) | |
 | NOISS | [#692](https://github.com/ZTL-ARTCC/Current_Website/pull/692) | |
+| [#672](https://github.com/ZTL-ARTCC/Current_Website/issues/672) | [#688](https://github.com/ZTL-ARTCC/Current_Website/pull/688) | |
 
 **Deploy Notes**
 
 **New Features in Deploy**
+- All drafts view in training tickets
 
 **Bug Fixes in Deploy**
 
