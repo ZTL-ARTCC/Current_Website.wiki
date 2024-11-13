@@ -11,6 +11,7 @@ _Deploy Tag:_ `vX.X.X`
 | NOISS | [#689](https://github.com/ZTL-ARTCC/Current_Website/pull/689) | |
 
 **Deploy Notes**
+- Manually run `RosterUpdate:UpdateAcademyExams` on deploy to update exams initially
 
 **New Features in Deploy**
 - All drafts view in training tickets
