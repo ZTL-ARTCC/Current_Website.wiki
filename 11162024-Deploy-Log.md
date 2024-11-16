@@ -4,10 +4,12 @@ _Deploy Tag:_ `vX.X.X`
 **Stories Deployed**
 | Story        | PR        | Toggle |
 | ------------ | --------- | ------ |
-| [#StoryNumber](https://github.com/ZTL-ARTCC/Current_Website/issues/StoryNumber) | [#PRNumber](https://github.com/ZTL-ARTCC/Current_Website/pull/PRNumber) | `toggle_name` |
+| N/A | [#693](https://github.com/ZTL-ARTCC/Current_Website/pull/693) | N/A |
 
 **Deploy Notes**
+- `SCHEDDY_MASTER_API_KEY` env var *Required*, DM Tyler for the production key
 
 **New Features in Deploy**
+- Switches from E!A to https://github.com/ZTL-ARTCC/scheddy
 
 **Bug Fixes in Deploy**
