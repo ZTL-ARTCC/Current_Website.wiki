@@ -1,11 +1,10 @@
 # 11/18/2024 Deploy Log
-_Deploy Tag:_ `vX.X.X`
+_Deploy Tag:_ `v2024.11.18-1`
 
 **Stories Deployed**
 | Story        | PR        | Toggle |
 | ------------ | --------- | ------ |
 | NOISS | [#694](https://github.com/ZTL-ARTCC/Current_Website/pull/694) | |
-| [#StoryNumber](https://github.com/ZTL-ARTCC/Current_Website/issues/StoryNumber) | [#PRNumber](https://github.com/ZTL-ARTCC/Current_Website/pull/PRNumber) | `toggle_name` |
 
 **Deploy Notes**
 
