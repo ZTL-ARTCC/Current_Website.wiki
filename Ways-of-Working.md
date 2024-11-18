@@ -2,8 +2,7 @@
 * [Storyboard](https://github.com/orgs/ZTL-ARTCC/projects/1)
 
 ### Development Process
-1. Story is written and added to backlog. An effort point estimation should be assigned by the person writing the story from the Fibonacci sequence (0.5, 1, 2, 3, 5, 8, 13)
-    * Stories with an estimated effort of 8 or 13 should be split into multiple stories
+1. Story is written and added to backlog.
     * Acceptance criteria should be criteria for the story to be considered complete
     * Dev notes should be detailed enough so that any dev can begin the work on the right track, but should not complete the work
     * Use the [story template](https://github.com/ZTL-ARTCC/Current_Website/wiki/Story-Template)
