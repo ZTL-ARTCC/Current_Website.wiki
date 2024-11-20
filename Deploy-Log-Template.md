@@ -15,4 +15,6 @@ _Deploy Tag:_ `vX.X.X`
 **New Features in Deploy**
 
 **Bug Fixes in Deploy**
+
+**Dependencies Updated**
 ```
