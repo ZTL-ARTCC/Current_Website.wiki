@@ -6,12 +6,15 @@ _Deploy Tag:_ `vX.X.X`
 | ------------ | --------- | ------ |
 | NOISS | [#696](https://github.com/ZTL-ARTCC/Current_Website/pull/696) | |
 | NOISS | [#697](https://github.com/ZTL-ARTCC/Current_Website/pull/697) | |
-| [#StoryNumber](https://github.com/ZTL-ARTCC/Current_Website/issues/StoryNumber) | [#PRNumber](https://github.com/ZTL-ARTCC/Current_Website/pull/PRNumber) | `toggle_name` |
+| [#502](https://github.com/ZTL-ARTCC/Current_Website/issues/502) | [#695](https://github.com/ZTL-ARTCC/Current_Website/pull/695) | |
 
 **Deploy Notes**
+* Requires manual update of role/permission tables
+* Sync this deploy with scheddy for feature roll-out
 
 **New Features in Deploy**
 * Reusable empty state pulled from realops
+* Adds marketing role/contributor permission
 
 **Bug Fixes in Deploy**
 
