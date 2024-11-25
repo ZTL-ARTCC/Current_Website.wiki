@@ -7,6 +7,7 @@ _Deploy Tag:_ `vX.X.X`
 | NOISS | [#696](https://github.com/ZTL-ARTCC/Current_Website/pull/696) | |
 | NOISS | [#697](https://github.com/ZTL-ARTCC/Current_Website/pull/697) | |
 | [#502](https://github.com/ZTL-ARTCC/Current_Website/issues/502) | [#695](https://github.com/ZTL-ARTCC/Current_Website/pull/695) | |
+| NOISS | [#699](https://github.com/ZTL-ARTCC/Current_Website/pull/699) | |
 
 **Deploy Notes**
 * Requires manual update of role/permission tables
@@ -15,6 +16,7 @@ _Deploy Tag:_ `vX.X.X`
 **New Features in Deploy**
 * Reusable empty state pulled from realops
 * Adds marketing role/contributor permission
+* Adds scheddy reschedule button to training sessions on the profile view
 
 **Bug Fixes in Deploy**
 
