@@ -4,12 +4,15 @@ _Deploy Tag:_ `vX.X.X`
 **Stories Deployed**
 | Story        | PR        | Toggle |
 | ------------ | --------- | ------ |
-| [#StoryNumber](https://github.com/ZTL-ARTCC/Current_Website/issues/StoryNumber) | [#PRNumber](https://github.com/ZTL-ARTCC/Current_Website/pull/PRNumber) | `toggle_name` |
+| NOISS | [#703](https://github.com/ZTL-ARTCC/Current_Website/pull/703) | |
+| [#604](https://github.com/ZTL-ARTCC/Current_Website/issues/604) | [#686](https://github.com/ZTL-ARTCC/Current_Website/pull/686) | |
 
 **Deploy Notes**
 
 **New Features in Deploy**
+* Implements ZTL Pilot Passport program
 
 **Bug Fixes in Deploy**
+* Fixes filename of Christmas-themed ZTL header logo
 
 **Dependencies Updated**
