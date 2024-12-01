@@ -8,6 +8,7 @@ _Deploy Tag:_ `vX.X.X`
 | [#604](https://github.com/ZTL-ARTCC/Current_Website/issues/604) | [#686](https://github.com/ZTL-ARTCC/Current_Website/pull/686) | |
 
 **Deploy Notes**
+* Run the Pilot Passport seeders
 
 **New Features in Deploy**
 * Implements ZTL Pilot Passport program
