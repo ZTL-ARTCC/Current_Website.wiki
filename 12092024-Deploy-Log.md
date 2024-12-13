@@ -11,6 +11,6 @@ _Deploy Tag:_ `vX.X.X`
 **New Features in Deploy**
 
 **Bug Fixes in Deploy**
-* Fix stop snow buttonn
+* Fix stop snow button
 
 **Dependencies Updated**
