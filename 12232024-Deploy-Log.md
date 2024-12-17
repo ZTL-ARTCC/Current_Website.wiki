@@ -5,6 +5,8 @@ _Deploy Tag:_ `vX.X.X`
 | Story        | PR        | Toggle |
 | ------------ | --------- | ------ |
 | [#StoryNumber](https://github.com/ZTL-ARTCC/Current_Website/issues/StoryNumber) | [#PRNumber](https://github.com/ZTL-ARTCC/Current_Website/pull/PRNumber) | `toggle_name` |
+| NOISS | [#708](https://github.com/ZTL-ARTCC/Current_Website/pull/708) | |
+
 
 **Deploy Notes**
 
@@ -13,3 +15,4 @@ _Deploy Tag:_ `vX.X.X`
 **Bug Fixes in Deploy**
 
 **Dependencies Updated**
+* Bump nanoid from 3.3.7 to 3.3.8
