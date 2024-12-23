@@ -13,6 +13,7 @@ _Deploy Tag:_ `v2024.12.23-1`
 **New Features in Deploy**
 
 **Bug Fixes in Deploy**
+* Ignores bootstrap cache files
 
 **Dependencies Updated**
 * Bump nanoid from 3.3.7 to 3.3.8
