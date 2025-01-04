@@ -4,7 +4,7 @@ _Deploy Tag:_ `vX.X.X`
 **Stories Deployed**
 | Story        | PR        | Toggle |
 | ------------ | --------- | ------ |
-| [#StoryNumber](https://github.com/ZTL-ARTCC/Current_Website/issues/StoryNumber) | [#PRNumber](https://github.com/ZTL-ARTCC/Current_Website/pull/PRNumber) | `toggle_name` |
+| NOISS | [#711](https://github.com/ZTL-ARTCC/Current_Website/pull/711) | |
 
 **Deploy Notes**
 
@@ -13,3 +13,4 @@ _Deploy Tag:_ `vX.X.X`
 **Bug Fixes in Deploy**
 
 **Dependencies Updated**
+* Bump phpoffice/phpspreadsheet from 1.29.4 to 1.29.7
