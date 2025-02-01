@@ -5,11 +5,12 @@ _Deploy Tag:_ `vX.X.X`
 | Story        | PR        | Toggle |
 | ------------ | --------- | ------ |
 | NOISS | [#720](https://github.com/ZTL-ARTCC/Current_Website/pull/720) | |
-| [#StoryNumber](https://github.com/ZTL-ARTCC/Current_Website/issues/StoryNumber) | [#PRNumber](https://github.com/ZTL-ARTCC/Current_Website/pull/PRNumber) | `toggle_name` |
+| [#701](https://github.com/ZTL-ARTCC/Current_Website/issues/701) | [#707](https://github.com/ZTL-ARTCC/Current_Website/pull/707) | |
 
 **Deploy Notes**
 
 **New Features in Deploy**
+* Restrict INS/MTR comments for own sessions
 
 **Bug Fixes in Deploy**
 * Fix 2x airfield description errors
