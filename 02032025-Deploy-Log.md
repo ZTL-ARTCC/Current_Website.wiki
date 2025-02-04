@@ -9,6 +9,7 @@ _Deploy Tag:_ `vX.X.X`
 | NOISS | [#722](https://github.com/ZTL-ARTCC/Current_Website/pull/722) | |
 | NOISS | [#723](https://github.com/ZTL-ARTCC/Current_Website/pull/723) | |
 | NOISS | [#721](https://github.com/ZTL-ARTCC/Current_Website/pull/721) | |
+| NOISS | [#724](https://github.com/ZTL-ARTCC/Current_Website/pull/724) | |
 
 **Deploy Notes**
 
@@ -22,3 +23,4 @@ _Deploy Tag:_ `vX.X.X`
 * Fixes URL for taxi routes
 
 **Dependencies Updated**
+* Bump phpoffice/phpspreadsheet from 1.29.7 to 1.29.9
