@@ -1,10 +1,11 @@
-# 03/24/2025 Deploy Log
+# 03/31/2025 Deploy Log
 _Deploy Tag:_ `vX.X.X`
 
 **Stories Deployed**
 | Story        | PR        | Toggle |
 | ------------ | --------- | ------ |
 | NOISS | [#735](https://github.com/ZTL-ARTCC/Current_Website/pull/735) | |
+| NOISS | [#733](https://github.com/ZTL-ARTCC/Current_Website/pull/733) | |
 
 **Deploy Notes**
 
@@ -14,3 +15,4 @@ _Deploy Tag:_ `vX.X.X`
 * Add ADM/SUP roles in event reports
 
 **Dependencies Updated**
+* Bump laravel/framework from 11.31.0 to 11.44.1
