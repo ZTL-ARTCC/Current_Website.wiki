@@ -9,6 +9,7 @@ _Deploy Tag:_ `vX.X.X`
 | NOISS | [#738](https://github.com/ZTL-ARTCC/Current_Website/pull/738) | |
 | NOISS | [#739](https://github.com/ZTL-ARTCC/Current_Website/pull/739) | |
 | NOISS | [#740](https://github.com/ZTL-ARTCC/Current_Website/pull/740) | |
+| NOISS | [#737](https://github.com/ZTL-ARTCC/Current_Website/pull/737) | |
 
 **Deploy Notes**
 
@@ -17,6 +18,7 @@ _Deploy Tag:_ `vX.X.X`
 
 **Bug Fixes in Deploy**
 * Add ADM/SUP roles in event reports
+* Fixes display errors in TA training report
 
 **Dependencies Updated**
 * Bump laravel/framework from 11.31.0 to 11.44.1
