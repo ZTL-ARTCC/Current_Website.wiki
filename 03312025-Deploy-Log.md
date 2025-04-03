@@ -13,6 +13,7 @@ _Deploy Tag:_ `vX.X.X`
 **Deploy Notes**
 
 **New Features in Deploy**
+* Automatically format airports for event stat reports
 
 **Bug Fixes in Deploy**
 * Add ADM/SUP roles in event reports
