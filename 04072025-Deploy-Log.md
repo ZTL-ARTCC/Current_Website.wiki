@@ -10,11 +10,15 @@ _Deploy Tag:_ `vX.X.X`
 | NOISS | [#739](https://github.com/ZTL-ARTCC/Current_Website/pull/739) | |
 | NOISS | [#740](https://github.com/ZTL-ARTCC/Current_Website/pull/740) | |
 | NOISS | [#737](https://github.com/ZTL-ARTCC/Current_Website/pull/737) | |
+| [#741](https://github.com/ZTL-ARTCC/Current_Website/pull/741) | [#742](https://github.com/ZTL-ARTCC/Current_Website/pull/742) | |
+| [#700](https://github.com/ZTL-ARTCC/Current_Website/pull/700) | [#744](https://github.com/ZTL-ARTCC/Current_Website/pull/744) | |
 
 **Deploy Notes**
 
 **New Features in Deploy**
 * Automatically format airports for event stat reports
+* Updates to Laravel 12 framework baseline
+* Replaces obsolete overflight API
 
 **Bug Fixes in Deploy**
 * Add ADM/SUP roles in event reports
