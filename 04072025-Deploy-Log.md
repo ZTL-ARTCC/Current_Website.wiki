@@ -12,6 +12,7 @@ _Deploy Tag:_ `vX.X.X`
 | NOISS | [#737](https://github.com/ZTL-ARTCC/Current_Website/pull/737) | |
 | [#741](https://github.com/ZTL-ARTCC/Current_Website/pull/741) | [#742](https://github.com/ZTL-ARTCC/Current_Website/pull/742) | |
 | [#700](https://github.com/ZTL-ARTCC/Current_Website/pull/700) | [#744](https://github.com/ZTL-ARTCC/Current_Website/pull/744) | |
+| [#749](https://github.com/ZTL-ARTCC/Current_Website/pull/749) | [#751](https://github.com/ZTL-ARTCC/Current_Website/pull/751) | |
 
 **Deploy Notes**
 
@@ -23,6 +24,7 @@ _Deploy Tag:_ `vX.X.X`
 **Bug Fixes in Deploy**
 * Add ADM/SUP roles in event reports
 * Fixes display errors in TA training report
+* Fix local hero challenge title display error
 
 **Dependencies Updated**
 * Bump laravel/framework from 11.31.0 to 11.44.1
