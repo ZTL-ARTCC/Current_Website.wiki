@@ -13,8 +13,9 @@ _Deploy Tag:_ `vX.X.X`
 | [#741](https://github.com/ZTL-ARTCC/Current_Website/pull/741) | [#742](https://github.com/ZTL-ARTCC/Current_Website/pull/742) | |
 | [#700](https://github.com/ZTL-ARTCC/Current_Website/pull/700) | [#744](https://github.com/ZTL-ARTCC/Current_Website/pull/744) | |
 | [#749](https://github.com/ZTL-ARTCC/Current_Website/pull/749) | [#751](https://github.com/ZTL-ARTCC/Current_Website/pull/751) | |
-| [#685](https://github.com/ZTL-ARTCC/Current_Website/pull/685) | [#752](https://github.com/ZTL-ARTCC/Current_Website/pull/752) | |
 | NOISS | [#729](https://github.com/ZTL-ARTCC/Current_Website/pull/729) | |
+| NOISS | [#729](https://github.com/ZTL-ARTCC/Current_Website/pull/729) | |
+| [#687](https://github.com/ZTL-ARTCC/Current_Website/issues/687) | [#684](https://github.com/ZTL-ARTCC/Current_Website/pull/684) | |
 
 **Deploy Notes**
 
@@ -23,6 +24,7 @@ _Deploy Tag:_ `vX.X.X`
 * Updates to Laravel 12 framework baseline
 * Replaces obsolete overflight API
 * Sends an email to the trainer when a student enters a ticket comment
+* Adds WYSIWYG editor to training tickets
 
 **Bug Fixes in Deploy**
 * Add ADM/SUP roles in event reports
