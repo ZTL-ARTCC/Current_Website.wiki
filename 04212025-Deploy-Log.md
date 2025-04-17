@@ -11,8 +11,9 @@ _Deploy Tag:_ `vX.X.X`
 **Deploy Notes**
 
 **New Features in Deploy**
+* Implements Fontawesome as a local library via npm
 
 **Bug Fixes in Deploy**
 
 **Dependencies Updated**
-*Bump http-proxy-middleware from 2.0.6 to 2.0.9
+* Bump http-proxy-middleware from 2.0.6 to 2.0.9
