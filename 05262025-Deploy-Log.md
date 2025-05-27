@@ -6,6 +6,7 @@ _Deploy Tag:_ `vX.X.X`
 | ------------ | --------- | ------ |
 | [#761](https://github.com/ZTL-ARTCC/Current_Website/issues/761) | [#762](https://github.com/ZTL-ARTCC/Current_Website/pull/762) ||
 | [#645](https://github.com/ZTL-ARTCC/Current_Website/issues/645) | [#754](https://github.com/ZTL-ARTCC/Current_Website/pull/754) ||
+| NOISS | [#767](https://github.com/ZTL-ARTCC/Current_Website/pull/767) ||
 
 **Deploy Notes**
 
@@ -14,5 +15,6 @@ _Deploy Tag:_ `vX.X.X`
 
 **Bug Fixes in Deploy**
 * Refactors sidebar menu - fixes zero space issue created by CSS trickery
+* Corrects queries associated with TA general stats
 
 **Dependencies Updated**
