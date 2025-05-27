@@ -5,6 +5,7 @@ _Deploy Tag:_ `vX.X.X`
 | Story        | PR        | Toggle |
 | ------------ | --------- | ------ |
 | [#761](https://github.com/ZTL-ARTCC/Current_Website/issues/761) | [#762](https://github.com/ZTL-ARTCC/Current_Website/pull/762) ||
+| [#645](https://github.com/ZTL-ARTCC/Current_Website/issues/645) | [#754](https://github.com/ZTL-ARTCC/Current_Website/pull/754) ||
 
 **Deploy Notes**
 
@@ -12,5 +13,6 @@ _Deploy Tag:_ `vX.X.X`
 * Implements an image upload adapter for CKEditor
 
 **Bug Fixes in Deploy**
+* Refactors sidebar menu - fixes zero space issue created by CSS trickery
 
 **Dependencies Updated**
