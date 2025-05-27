@@ -1,6 +1,7 @@
 # Deploy Logs 2025
 Deploys occur once a week on Mondays at 07:00 eastern time. Below is a list of logs for each deploy and each log will contain information for each deploy.
 
+* [06/02/2025](https://github.com/ZTL-ARTCC/Current_Website/wiki/06022025-Deploy-Log)
 * [05/26/2025](https://github.com/ZTL-ARTCC/Current_Website/wiki/05262025-Deploy-Log)
 * [05/19/2025](https://github.com/ZTL-ARTCC/Current_Website/wiki/05192025-Deploy-Log)
 * [04/28/2025](https://github.com/ZTL-ARTCC/Current_Website/wiki/04282025-Deploy-Log)
