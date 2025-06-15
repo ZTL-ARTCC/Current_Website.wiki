@@ -4,12 +4,13 @@ _Deploy Tag:_ `vX.X.X`
 **Stories Deployed**
 | Story        | PR        | Toggle |
 | ------------ | --------- | ------ |
-| [#StoryNumber](https://github.com/ZTL-ARTCC/Current_Website/issues/StoryNumber) | [#PRNumber](https://github.com/ZTL-ARTCC/Current_Website/pull/PRNumber) | `toggle_name` |
+| [#773](https://github.com/ZTL-ARTCC/Current_Website/issues/773) | [#774](https://github.com/ZTL-ARTCC/Current_Website/pull/774) | |
 
 **Deploy Notes**
 
 **New Features in Deploy**
 
 **Bug Fixes in Deploy**
+* Fix the display issue when including links in instructor notes for training tickets
 
 **Dependencies Updated**
