@@ -4,6 +4,8 @@ _Deploy Tag:_ `vX.X.X`
 **Stories Deployed**
 | Story        | PR        | Toggle |
 | ------------ | --------- | ------ |
+| NOISS | [#779](https://github.com/ZTL-ARTCC/Current_Website/pull/779) |  |
+| NOISS | [#780](https://github.com/ZTL-ARTCC/Current_Website/pull/780) |  |
 | [#StoryNumber](https://github.com/ZTL-ARTCC/Current_Website/issues/StoryNumber) | [#PRNumber](https://github.com/ZTL-ARTCC/Current_Website/pull/PRNumber) | `toggle_name` |
 
 **Deploy Notes**
@@ -13,3 +15,5 @@ _Deploy Tag:_ `vX.X.X`
 **Bug Fixes in Deploy**
 
 **Dependencies Updated**
+* Bump pbkdf2 from 3.1.2 to 3.1.3
+* Bump brace-expansion from 1.1.11 to 1.1.12
