@@ -12,5 +12,6 @@ _Deploy Tag:_ `vX.X.X`
 **New Features in Deploy**
 
 **Bug Fixes in Deploy**
+* Recenter hours on stats page
 
 **Dependencies Updated**
