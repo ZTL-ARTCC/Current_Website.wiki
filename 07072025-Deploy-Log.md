@@ -7,7 +7,7 @@ _Deploy Tag:_ `vX.X.X`
 | NOISS | [#785](https://github.com/ZTL-ARTCC/Current_Website/pull/785) | |
 | NOISS | [#784](https://github.com/ZTL-ARTCC/Current_Website/pull/784) | |
 | NOISS | [#783](https://github.com/ZTL-ARTCC/Current_Website/pull/783) | |
-| [#StoryNumber](https://github.com/ZTL-ARTCC/Current_Website/issues/StoryNumber) | [#PRNumber](https://github.com/ZTL-ARTCC/Current_Website/pull/PRNumber) | `toggle_name` |
+| [#386](https://github.com/ZTL-ARTCC/Current_Website/issues/386) | [#791](https://github.com/ZTL-ARTCC/Current_Website/pull/791) | |
 
 **Deploy Notes**
 
@@ -19,3 +19,4 @@ _Deploy Tag:_ `vX.X.X`
 * Add empty state when no visit requests
 
 **Dependencies Updated**
+* Bootstrap 4.x to 5.3
