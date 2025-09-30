@@ -17,6 +17,7 @@ _Deploy Tag:_ `vX.X.X`
 **New Features in Deploy**
 
 **Bug Fixes in Deploy**
+* Fixes "airport airport" bug in airfield view
 
 **Dependencies Updated**
 * Bump livewire/livewire from 3.6.2 to 3.6.4
