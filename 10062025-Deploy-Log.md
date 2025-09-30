@@ -4,6 +4,12 @@ _Deploy Tag:_ `vX.X.X`
 **Stories Deployed**
 | Story        | PR        | Toggle |
 | ------------ | --------- | ------ |
+| | [#788](https://github.com/ZTL-ARTCC/Current_Website/pull/788) | |
+| | [#789](https://github.com/ZTL-ARTCC/Current_Website/pull/789) | |
+| | [#790](https://github.com/ZTL-ARTCC/Current_Website/pull/790) | |
+| | [#792](https://github.com/ZTL-ARTCC/Current_Website/pull/792) | |
+| | [#793](https://github.com/ZTL-ARTCC/Current_Website/pull/793) | |
+| | [#794](https://github.com/ZTL-ARTCC/Current_Website/pull/794) | |
 | [#StoryNumber](https://github.com/ZTL-ARTCC/Current_Website/issues/StoryNumber) | [#PRNumber](https://github.com/ZTL-ARTCC/Current_Website/pull/PRNumber) | `toggle_name` |
 
 **Deploy Notes**
@@ -13,3 +19,9 @@ _Deploy Tag:_ `vX.X.X`
 **Bug Fixes in Deploy**
 
 **Dependencies Updated**
+* Bump livewire/livewire from 3.6.2 to 3.6.4
+* Bump on-headers and compression
+* Bump form-data from 4.0.0 to 4.0.4
+* Bump sha.js from 2.4.11 to 2.4.12
+* Bump cipher-base from 1.0.4 to 1.0.6
+* Bump phpoffice/phpspreadsheet from 1.29.10 to 1.30.0
