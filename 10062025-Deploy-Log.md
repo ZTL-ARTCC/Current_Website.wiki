@@ -10,8 +10,8 @@ _Deploy Tag:_ `vX.X.X`
 | NOISS | [#792](https://github.com/ZTL-ARTCC/Current_Website/pull/792) | |
 | NOISS | [#793](https://github.com/ZTL-ARTCC/Current_Website/pull/793) | |
 | NOISS | [#794](https://github.com/ZTL-ARTCC/Current_Website/pull/794) | |
-| [#StoryNumber](https://github.com/ZTL-ARTCC/Current_Website/issues/StoryNumber) | [#PRNumber](https://github.com/ZTL-ARTCC/Current_Website/pull/PRNumber) | `toggle_name` |
-
+| [#795](https://github.com/ZTL-ARTCC/Current_Website/issues/795) | [#799](https://github.com/ZTL-ARTCC/Current_Website/pull/799) | |
+| [#796](https://github.com/ZTL-ARTCC/Current_Website/issues/796) | [#798](https://github.com/ZTL-ARTCC/Current_Website/pull/798) | |
 **Deploy Notes**
 
 **New Features in Deploy**
