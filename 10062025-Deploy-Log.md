@@ -13,6 +13,7 @@ _Deploy Tag:_ `vX.X.X`
 | [#795](https://github.com/ZTL-ARTCC/Current_Website/issues/795) | [#799](https://github.com/ZTL-ARTCC/Current_Website/pull/799) | |
 | [#796](https://github.com/ZTL-ARTCC/Current_Website/issues/796) | [#798](https://github.com/ZTL-ARTCC/Current_Website/pull/798) | |
 | NOISS | [#800](https://github.com/ZTL-ARTCC/Current_Website/pull/800) | |
+| NOISS | [#803](https://github.com/ZTL-ARTCC/Current_Website/pull/803) | |
 
 **Deploy Notes**
 
@@ -21,6 +22,7 @@ _Deploy Tag:_ `vX.X.X`
 **Bug Fixes in Deploy**
 * Fixes "airport airport" bug in airfield view
 * Fixes an errant text bug near the Discord role sync button on the profile view
+* Updates the API link for pulling METAR/TAF data
 
 **Dependencies Updated**
 * Bump livewire/livewire from 3.6.2 to 3.6.4
