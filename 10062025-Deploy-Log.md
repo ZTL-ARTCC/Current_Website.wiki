@@ -18,8 +18,11 @@ _Deploy Tag:_ `vX.X.X`
 | [#748](https://github.com/ZTL-ARTCC/Current_Website/issues/748) | [#801](https://github.com/ZTL-ARTCC/Current_Website/pull/801) | |
 
 **Deploy Notes**
+* Update cron php path to 8.4
+* Ensure prod is running php 8.4
 
 **New Features in Deploy**
+* PHP 8.4
 
 **Bug Fixes in Deploy**
 * Fixes "airport airport" bug in airfield view
