@@ -16,6 +16,7 @@ _Deploy Tag:_ `vX.X.X`
 | NOISS | [#803](https://github.com/ZTL-ARTCC/Current_Website/pull/803) | |
 | NOISS | [#802](https://github.com/ZTL-ARTCC/Current_Website/pull/802) | |
 | [#748](https://github.com/ZTL-ARTCC/Current_Website/issues/748) | [#801](https://github.com/ZTL-ARTCC/Current_Website/pull/801) | |
+| NOISS | [#804](https://github.com/ZTL-ARTCC/Current_Website/pull/804) | |
 
 **Deploy Notes**
 * Update cron php path to 8.4
@@ -29,6 +30,7 @@ _Deploy Tag:_ `vX.X.X`
 * Fixes an errant text bug near the Discord role sync button on the profile view
 * Updates the API link for pulling METAR/TAF data
 * Allow training staff to remove controller certifications on the roster
+* Prevents UpdateWeather from failing when no airfields are configured
 
 **Dependencies Updated**
 * Bump livewire/livewire from 3.6.2 to 3.6.4
