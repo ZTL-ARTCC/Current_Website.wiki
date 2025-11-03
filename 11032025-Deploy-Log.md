@@ -1,5 +1,5 @@
 # 11/03/2025 Deploy Log
-_Deploy Tag:_ `vX.X.X`
+_Deploy Tag:_ `v2025.11.03-1`
 
 **Stories Deployed**
 | Story        | PR        | Toggle |
@@ -8,7 +8,6 @@ _Deploy Tag:_ `vX.X.X`
 | NOISS | [#811](https://github.com/ZTL-ARTCC/Current_Website/pull/811) | |
 | NOISS | [#812](https://github.com/ZTL-ARTCC/Current_Website/pull/812) | |
 | NOISS | [#813](https://github.com/ZTL-ARTCC/Current_Website/pull/813) | |
-| [#StoryNumber](https://github.com/ZTL-ARTCC/Current_Website/issues/StoryNumber) | [#PRNumber](https://github.com/ZTL-ARTCC/Current_Website/pull/PRNumber) | `toggle_name` |
 
 **Deploy Notes**
 
