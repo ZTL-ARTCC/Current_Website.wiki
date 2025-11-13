@@ -4,7 +4,8 @@ _Deploy Tag:_ `vX.X.X`
 **Stories Deployed**
 | Story        | PR        | Toggle |
 | ------------ | --------- | ------ |
-| [#StoryNumber](https://github.com/ZTL-ARTCC/Current_Website/issues/StoryNumber) | [#PRNumber](https://github.com/ZTL-ARTCC/Current_Website/pull/PRNumber) | `toggle_name` |
+| [#444](https://github.com/ZTL-ARTCC/Current_Website/issues/444) | [#810](https://github.com/ZTL-ARTCC/Current_Website/pull/810) | |
+| NOISS | [#819](https://github.com/ZTL-ARTCC/Current_Website/pull/819) | |
 
 **Deploy Notes**
 
@@ -13,3 +14,5 @@ _Deploy Tag:_ `vX.X.X`
 **Bug Fixes in Deploy**
 
 **Dependencies Updated**
+* Migrate from Laravel Mix to Vite
+* Bump symfony/http-foundation from 7.3.4 to 7.3.7
