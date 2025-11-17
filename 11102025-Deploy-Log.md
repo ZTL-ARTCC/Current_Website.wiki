@@ -7,19 +7,25 @@ _Deploy Tag:_ `vX.X.X`
 | [#444](https://github.com/ZTL-ARTCC/Current_Website/issues/444) | [#810](https://github.com/ZTL-ARTCC/Current_Website/pull/810) | |
 | NOISS | [#816](https://github.com/ZTL-ARTCC/Current_Website/pull/816) | |
 | NOISS | [#817](https://github.com/ZTL-ARTCC/Current_Website/pull/817) | |
+| NOISS | [#818](https://github.com/ZTL-ARTCC/Current_Website/pull/818) | |
 | NOISS | [#819](https://github.com/ZTL-ARTCC/Current_Website/pull/819) | |
 | NOISS | [#820](https://github.com/ZTL-ARTCC/Current_Website/pull/820) | |
 | NOISS | [#821](https://github.com/ZTL-ARTCC/Current_Website/pull/821) | |
 | NOISS | [#822](https://github.com/ZTL-ARTCC/Current_Website/pull/822) | |
+| NOISS | [#823](https://github.com/ZTL-ARTCC/Current_Website/pull/823) | |
+| NOISS | [#824](https://github.com/ZTL-ARTCC/Current_Website/pull/824) | |
 
 **Deploy Notes**
 
 **New Features in Deploy**
+* JS helper that ensures proper formatting of times entered into training tickets
 
 **Bug Fixes in Deploy**
 * Fix ATC bookings
 * Add error protection to Scheddy calls to prevent API-related failures
 * Fix airport search
+* Fix training staff roster update bug
+* Fixes JS issues associated with ramp maps
 
 **Dependencies Updated**
 * Migrate from Laravel Mix to Vite
