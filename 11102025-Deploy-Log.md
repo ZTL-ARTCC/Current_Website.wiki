@@ -5,6 +5,7 @@ _Deploy Tag:_ `vX.X.X`
 | Story        | PR        | Toggle |
 | ------------ | --------- | ------ |
 | [#444](https://github.com/ZTL-ARTCC/Current_Website/issues/444) | [#810](https://github.com/ZTL-ARTCC/Current_Website/pull/810) | |
+| [#806](https://github.com/ZTL-ARTCC/Current_Website/issues/806) | [#814](https://github.com/ZTL-ARTCC/Current_Website/pull/814) | |
 | NOISS | [#816](https://github.com/ZTL-ARTCC/Current_Website/pull/816) | |
 | NOISS | [#817](https://github.com/ZTL-ARTCC/Current_Website/pull/817) | |
 | NOISS | [#818](https://github.com/ZTL-ARTCC/Current_Website/pull/818) | |
@@ -19,6 +20,7 @@ _Deploy Tag:_ `vX.X.X`
 
 **New Features in Deploy**
 * JS helper that ensures proper formatting of times entered into training tickets
+* Have button allowing trainers to search by trainers created by them
 
 **Bug Fixes in Deploy**
 * Fix ATC bookings
