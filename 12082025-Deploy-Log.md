@@ -6,10 +6,11 @@ _Deploy Tag:_ `vX.X.X`
 | ------------ | --------- | ------ |
 | NOISS | [#825](https://github.com/ZTL-ARTCC/Current_Website/pull/825) | |
 | NOISS | [#828](https://github.com/ZTL-ARTCC/Current_Website/pull/828) | |
-| [#505](https://github.com/ZTL-ARTCC/Current_Website/issues/505) | [#832](https://github.com/ZTL-ARTCC/Current_Website/pull/832) | |
+| [#746](https://github.com/ZTL-ARTCC/Current_Website/issues/746) | [#830](https://github.com/ZTL-ARTCC/Current_Website/pull/830) | |
 | NOISS | [#831](https://github.com/ZTL-ARTCC/Current_Website/pull/831) | |
+| [#505](https://github.com/ZTL-ARTCC/Current_Website/issues/505) | [#832](https://github.com/ZTL-ARTCC/Current_Website/pull/832) | |
 | NOISS | [#834](https://github.com/ZTL-ARTCC/Current_Website/pull/834) | `moodle` |
-| [#StoryNumber](https://github.com/ZTL-ARTCC/Current_Website/issues/StoryNumber) | [#PRNumber](https://github.com/ZTL-ARTCC/Current_Website/pull/PRNumber) | `toggle_name` |
+| [#807](https://github.com/ZTL-ARTCC/Current_Website/issues/807) | [#835](https://github.com/ZTL-ARTCC/Current_Website/pull/835) | |
 
 **Deploy Notes**
 * Adds a test for the bulk mailer
@@ -17,6 +18,8 @@ _Deploy Tag:_ `vX.X.X`
 **New Features in Deploy**
 * Pull static images into Vite assets
 * Adds the `moodle` feature toggle and a new link in the sidebar
+* Adds TA ticket sort views
+* Adds TA student notes
 
 **Bug Fixes in Deploy**
 * Fix minor display bugs on the TA dashboard
