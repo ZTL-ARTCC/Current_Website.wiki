@@ -8,12 +8,13 @@ _Deploy Tag:_ `vX.X.X`
 | NOISS | [#843](https://github.com/ZTL-ARTCC/Current_Website/pull/843) | |
 | NOISS | [#844](https://github.com/ZTL-ARTCC/Current_Website/pull/844) | |
 | NOISS | [#845](https://github.com/ZTL-ARTCC/Current_Website/pull/845) | |
-| [#StoryNumber](https://github.com/ZTL-ARTCC/Current_Website/issues/StoryNumber) | [#PRNumber](https://github.com/ZTL-ARTCC/Current_Website/pull/PRNumber) | `toggle_name` |
+| [#787](https://github.com/ZTL-ARTCC/Current_Website/issues/787) | [#827](https://github.com/ZTL-ARTCC/Current_Website/pull/827) | `s1_push` |
 
 **Deploy Notes**
 
 **New Features in Deploy**
 * Add name privacy protection to public staff view
+* Push OBS->S1 promotion to VATUSA
 
 **Bug Fixes in Deploy**
 * Fixes 2 minor bugs in the admin calendar/news CRUD views
