@@ -7,11 +7,13 @@ _Deploy Tag:_ `vX.X.X`
 | NOISS | [#842](https://github.com/ZTL-ARTCC/Current_Website/pull/842) | |
 | NOISS | [#843](https://github.com/ZTL-ARTCC/Current_Website/pull/843) | |
 | NOISS | [#844](https://github.com/ZTL-ARTCC/Current_Website/pull/844) | |
+| NOISS | [#845](https://github.com/ZTL-ARTCC/Current_Website/pull/845) | |
 | [#StoryNumber](https://github.com/ZTL-ARTCC/Current_Website/issues/StoryNumber) | [#PRNumber](https://github.com/ZTL-ARTCC/Current_Website/pull/PRNumber) | `toggle_name` |
 
 **Deploy Notes**
 
 **New Features in Deploy**
+* Add name privacy protection to public staff view
 
 **Bug Fixes in Deploy**
 * Fixes 2 minor bugs in the admin calendar/news CRUD views
