@@ -6,6 +6,7 @@ _Deploy Tag:_ `vX.X.X`
 | ------------ | --------- | ------ |
 | NOISS | [#842](https://github.com/ZTL-ARTCC/Current_Website/pull/842) | |
 | NOISS | [#843](https://github.com/ZTL-ARTCC/Current_Website/pull/843) | |
+| NOISS | [#844](https://github.com/ZTL-ARTCC/Current_Website/pull/844) | |
 | [#StoryNumber](https://github.com/ZTL-ARTCC/Current_Website/issues/StoryNumber) | [#PRNumber](https://github.com/ZTL-ARTCC/Current_Website/pull/PRNumber) | `toggle_name` |
 
 **Deploy Notes**
@@ -13,6 +14,7 @@ _Deploy Tag:_ `vX.X.X`
 **New Features in Deploy**
 
 **Bug Fixes in Deploy**
+* Fixes 2 minor bugs in the admin calendar/news CRUD views
 
 **Dependencies Updated**
 * Bump tar and @ckeditor/ckeditor5-dev-utils
