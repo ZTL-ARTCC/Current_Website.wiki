@@ -1,0 +1,19 @@
+# 01/26/2026 Deploy Log
+_Deploy Tag:_ `vX.X.X`
+
+**Stories Deployed**
+| Story        | PR        | Toggle |
+| ------------ | --------- | ------ |
+| NOISS | [#842](https://github.com/ZTL-ARTCC/Current_Website/pull/842) | |
+| NOISS | [#843](https://github.com/ZTL-ARTCC/Current_Website/pull/843) | |
+| [#StoryNumber](https://github.com/ZTL-ARTCC/Current_Website/issues/StoryNumber) | [#PRNumber](https://github.com/ZTL-ARTCC/Current_Website/pull/PRNumber) | `toggle_name` |
+
+**Deploy Notes**
+
+**New Features in Deploy**
+
+**Bug Fixes in Deploy**
+
+**Dependencies Updated**
+* Bump tar and @ckeditor/ckeditor5-dev-utils
+* Bump lodash-es, @ckeditor/ckeditor5-adapter-ckfinder, @ckeditor/ckeditor5-basic-styles, @ckeditor/ckeditor5-block-quote, @ckeditor/ckeditor5-editor-classic, @ckeditor/ckeditor5-essentials, @ckeditor/ckeditor5-heading, @ckeditor/ckeditor5-horizontal-line, @ckeditor/ckeditor5-image, @ckeditor/ckeditor5-indent, @ckeditor/ckeditor5-link, @ckeditor/ckeditor5-list, @ckeditor/ckeditor5-media-embed, @ckeditor/ckeditor5-table and @ckeditor/ckeditor5-theme-lark
