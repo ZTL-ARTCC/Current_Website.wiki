@@ -5,6 +5,9 @@ _Deploy Tag:_ `vX.X.X`
 | Story        | PR        | Toggle |
 | ------------ | --------- | ------ |
 | NOISS | [#846](https://github.com/ZTL-ARTCC/Current_Website/pull/846) | |
+| NOISS | [#847](https://github.com/ZTL-ARTCC/Current_Website/pull/847) | |
+| NOISS | [#848](https://github.com/ZTL-ARTCC/Current_Website/pull/848) | |
+| NOISS | [#849](https://github.com/ZTL-ARTCC/Current_Website/pull/849) | |
 | [#StoryNumber](https://github.com/ZTL-ARTCC/Current_Website/issues/StoryNumber) | [#PRNumber](https://github.com/ZTL-ARTCC/Current_Website/pull/PRNumber) | `toggle_name` |
 
 **Deploy Notes**
@@ -15,3 +18,6 @@ _Deploy Tag:_ `vX.X.X`
 
 **Dependencies Updated**
 * Bump phpunit/phpunit from 11.5.42 to 11.5.50
+* Bump symfony/process from 7.3.4 to 7.4.5
+* Bump tar from 7.5.5 to 7.5.7
+* Bump psy/psysh from 0.12.13 to 0.12.19
