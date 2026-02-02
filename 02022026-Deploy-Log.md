@@ -7,11 +7,14 @@ _Deploy Tag:_ `vX.X.X`
 | NOISS | [#846](https://github.com/ZTL-ARTCC/Current_Website/pull/846) | |
 | NOISS | [#847](https://github.com/ZTL-ARTCC/Current_Website/pull/847) | |
 | NOISS | [#848](https://github.com/ZTL-ARTCC/Current_Website/pull/848) | |
+| NOISS | [#851](https://github.com/ZTL-ARTCC/Current_Website/pull/851) | |
 | [#StoryNumber](https://github.com/ZTL-ARTCC/Current_Website/issues/StoryNumber) | [#PRNumber](https://github.com/ZTL-ARTCC/Current_Website/pull/PRNumber) | `toggle_name` |
 
 **Deploy Notes**
 
 **New Features in Deploy**
+* Ability for automatic rebuilding of assets in dev mode
+* 
 
 **Bug Fixes in Deploy**
 
