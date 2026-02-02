@@ -9,7 +9,6 @@ _Deploy Tag:_ `v2026.02.02-1`
 | NOISS | [#848](https://github.com/ZTL-ARTCC/Current_Website/pull/848) | |
 | NOISS | [#851](https://github.com/ZTL-ARTCC/Current_Website/pull/851) | |
 | [#809](https://github.com/ZTL-ARTCC/Current_Website/issues/809) | [#850](https://github.com/ZTL-ARTCC/Current_Website/pull/850) | |
-| [#StoryNumber](https://github.com/ZTL-ARTCC/Current_Website/issues/StoryNumber) | [#PRNumber](https://github.com/ZTL-ARTCC/Current_Website/pull/PRNumber) | `toggle_name` |
 
 **Deploy Notes**
 
