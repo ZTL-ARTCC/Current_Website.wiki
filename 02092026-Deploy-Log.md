@@ -6,6 +6,7 @@ _Deploy Tag:_ `vX.X.X`
 | ------------ | --------- | ------ |
 | NOISS | [#853](https://github.com/ZTL-ARTCC/Current_Website/pull/853) | |
 | NOISS | [#854](https://github.com/ZTL-ARTCC/Current_Website/pull/854) | |
+| [#826](https://github.com/ZTL-ARTCC/Current_Website/issues/826) | [#852](https://github.com/ZTL-ARTCC/Current_Website/pull/852) | `toggle_name` |
 | [#StoryNumber](https://github.com/ZTL-ARTCC/Current_Website/issues/StoryNumber) | [#PRNumber](https://github.com/ZTL-ARTCC/Current_Website/pull/PRNumber) | `toggle_name` |
 
 **Deploy Notes**
@@ -14,6 +15,7 @@ _Deploy Tag:_ `vX.X.X`
 * Adds email addresses to roster purge view at DATM's request
 
 **Bug Fixes in Deploy**
+* Fix training ticket pagination
 
 **Dependencies Updated**
 * Bump @isaacs/brace-expansion from 5.0.0 to 5.0.1
