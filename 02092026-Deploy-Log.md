@@ -10,10 +10,11 @@ _Deploy Tag:_ `vX.X.X`
 | NOISS | [#855](https://github.com/ZTL-ARTCC/Current_Website/pull/855) | |
 | NOISS | [#856](https://github.com/ZTL-ARTCC/Current_Website/pull/856) | |
 | NOISS | [#857](https://github.com/ZTL-ARTCC/Current_Website/pull/857) | |
+| NOISS | [#858](https://github.com/ZTL-ARTCC/Current_Website/pull/858) | `s1_push` `event_assignment_toggle` `discord_role_updater`|
 | NOISS | [#859](https://github.com/ZTL-ARTCC/Current_Website/pull/859) | |
-| [#StoryNumber](https://github.com/ZTL-ARTCC/Current_Website/issues/StoryNumber) | [#PRNumber](https://github.com/ZTL-ARTCC/Current_Website/pull/PRNumber) | `toggle_name` |
 
 **Deploy Notes**
+* Removes feature toggles that are no longer necessary
 
 **New Features in Deploy**
 * Adds email addresses to roster purge view at DATM's request
