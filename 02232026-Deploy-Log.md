@@ -4,6 +4,7 @@ _Deploy Tag:_ `vX.X.X`
 **Stories Deployed**
 | Story        | PR        | Toggle |
 | ------------ | --------- | ------ |
+| [#863](https://github.com/ZTL-ARTCC/Current_Website/issues/863) | [#867](https://github.com/ZTL-ARTCC/Current_Website/pull/867) | |
 | [#StoryNumber](https://github.com/ZTL-ARTCC/Current_Website/issues/StoryNumber) | [#PRNumber](https://github.com/ZTL-ARTCC/Current_Website/pull/PRNumber) | `toggle_name` |
 
 **Deploy Notes**
@@ -11,5 +12,6 @@ _Deploy Tag:_ `vX.X.X`
 **New Features in Deploy**
 
 **Bug Fixes in Deploy**
+* Move all the audits into one central function to setup for impersonation
 
 **Dependencies Updated**
