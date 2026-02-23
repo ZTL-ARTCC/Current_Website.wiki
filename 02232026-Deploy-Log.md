@@ -6,6 +6,8 @@ _Deploy Tag:_ `vX.X.X`
 | ------------ | --------- | ------ |
 | [#863](https://github.com/ZTL-ARTCC/Current_Website/issues/863) | [#867](https://github.com/ZTL-ARTCC/Current_Website/pull/867) | |
 | NOISS | [#865](https://github.com/ZTL-ARTCC/Current_Website/pull/865) | |
+| NOISS | [#868](https://github.com/ZTL-ARTCC/Current_Website/pull/868) | |
+| NOISS | [#869](https://github.com/ZTL-ARTCC/Current_Website/pull/869) | |
 | [#StoryNumber](https://github.com/ZTL-ARTCC/Current_Website/issues/StoryNumber) | [#PRNumber](https://github.com/ZTL-ARTCC/Current_Website/pull/PRNumber) | `toggle_name` |
 
 **Deploy Notes**
@@ -17,3 +19,5 @@ _Deploy Tag:_ `vX.X.X`
 * Move all the audits into one central function to setup for impersonation
 
 **Dependencies Updated**
+* Bump tar from 7.5.7 to 7.5.9
+* Bump ajv from 6.12.6 to 6.14.0
