@@ -8,12 +8,13 @@ _Deploy Tag:_ `vX.X.X`
 | NOISS | [#865](https://github.com/ZTL-ARTCC/Current_Website/pull/865) | |
 | NOISS | [#868](https://github.com/ZTL-ARTCC/Current_Website/pull/868) | |
 | NOISS | [#869](https://github.com/ZTL-ARTCC/Current_Website/pull/869) | |
-| [#StoryNumber](https://github.com/ZTL-ARTCC/Current_Website/issues/StoryNumber) | [#PRNumber](https://github.com/ZTL-ARTCC/Current_Website/pull/PRNumber) | `toggle_name` |
+| [#659](https://github.com/ZTL-ARTCC/Current_Website/issues/659) | [#837](https://github.com/ZTL-ARTCC/Current_Website/pull/837) | `realops` |
 
 **Deploy Notes**
 
 **New Features in Deploy**
 * Move toggles and session variables into an enum
+* Realops Pre-file/Export Buttons
 
 **Bug Fixes in Deploy**
 * Move all the audits into one central function to setup for impersonation
