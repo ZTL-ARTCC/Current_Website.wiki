@@ -11,12 +11,10 @@ _Deploy Tag:_ `vX.X.X`
 | NOISS | [#876](https://github.com/ZTL-ARTCC/Current_Website/pull/876) | |
 | NOISS | [#877](https://github.com/ZTL-ARTCC/Current_Website/pull/877) | |
 | NOISS | [#878](https://github.com/ZTL-ARTCC/Current_Website/pull/878) | |
-| [#863](https://github.com/ZTL-ARTCC/Current_Website/issues/863) | [#866](https://github.com/ZTL-ARTCC/Current_Website/pull/866) | `impersonation` |
 
 **Deploy Notes**
 
 **New Features in Deploy**
-* Implements impersonation feature for development/debugging
 
 **Bug Fixes in Deploy**
 
