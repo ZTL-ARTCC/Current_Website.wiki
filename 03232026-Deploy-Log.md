@@ -4,11 +4,13 @@ _Deploy Tag:_ `vX.X.X`
 **Stories Deployed**
 | Story        | PR        | Toggle |
 | ------------ | --------- | ------ |
-| [#StoryNumber](https://github.com/ZTL-ARTCC/Current_Website/issues/StoryNumber) | [#PRNumber](https://github.com/ZTL-ARTCC/Current_Website/pull/PRNumber) | `toggle_name` |
+| [#863](https://github.com/ZTL-ARTCC/Current_Website/issues/863) | [#866](https://github.com/ZTL-ARTCC/Current_Website/pull/866) | `impersonation` |
 
 **Deploy Notes**
+* Ensure impersonation toggle is set as appropriate
 
 **New Features in Deploy**
+* Impersonation for web staff
 
 **Bug Fixes in Deploy**
 
