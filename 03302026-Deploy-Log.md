@@ -4,12 +4,19 @@ _Deploy Tag:_ `vX.X.X`
 **Stories Deployed**
 | Story        | PR        | Toggle |
 | ------------ | --------- | ------ |
-| [#StoryNumber](https://github.com/ZTL-ARTCC/Current_Website/issues/StoryNumber) | [#PRNumber](https://github.com/ZTL-ARTCC/Current_Website/pull/PRNumber) | `toggle_name` |
+| NOISS | [#890](https://github.com/ZTL-ARTCC/Current_Website/pull/890) | |
+| [#862](https://github.com/ZTL-ARTCC/Current_Website/issues/862) | [#885](https://github.com/ZTL-ARTCC/Current_Website/pull/885) | |
+| NOISS | [#891](https://github.com/ZTL-ARTCC/Current_Website/pull/891) | |
+| NOISS | [#892](https://github.com/ZTL-ARTCC/Current_Website/pull/892) | |
 
 **Deploy Notes**
 
 **New Features in Deploy**
 
 **Bug Fixes in Deploy**
+* Fixes behavior of event registration view
+* Add DST indicator to TZ abbreviation
+* Fix AM/PM time display bug
 
 **Dependencies Updated**
+* Bump picomatch from 2.3.1 to 2.3.2
