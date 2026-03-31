@@ -9,6 +9,7 @@ _Deploy Tag:_ `vX.X.X`
 | NOISS | [#891](https://github.com/ZTL-ARTCC/Current_Website/pull/891) | |
 | NOISS | [#892](https://github.com/ZTL-ARTCC/Current_Website/pull/892) | |
 | NOISS | [#893](https://github.com/ZTL-ARTCC/Current_Website/pull/893) | |
+| [#861](https://github.com/ZTL-ARTCC/Current_Website/issues/861) | [#884](https://github.com/ZTL-ARTCC/Current_Website/pull/884) | |
 
 **Deploy Notes**
 
@@ -19,6 +20,7 @@ _Deploy Tag:_ `vX.X.X`
 * Add DST indicator to TZ abbreviation
 * Fix AM/PM time display bug
 * Fixes issue where public site doesn't work at all when impersonation enabled
+* Guards event routes with middleware - enforces hidden views
 
 **Dependencies Updated**
 * Bump picomatch from 2.3.1 to 2.3.2
