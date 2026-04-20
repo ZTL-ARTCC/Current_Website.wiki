@@ -7,13 +7,16 @@ _Deploy Tag:_ `vX.X.X`
 | NOISS | [#899](https://github.com/ZTL-ARTCC/Current_Website/pull/899) | |
 | NOISS | [#900](https://github.com/ZTL-ARTCC/Current_Website/pull/900) | |
 | NOISS | [#901](https://github.com/ZTL-ARTCC/Current_Website/pull/901) | |
-| [#StoryNumber](https://github.com/ZTL-ARTCC/Current_Website/issues/StoryNumber) | [#PRNumber](https://github.com/ZTL-ARTCC/Current_Website/pull/PRNumber) | `toggle_name` |
+| [#895](https://github.com/ZTL-ARTCC/Current_Website/issues/895) | [#896](https://github.com/ZTL-ARTCC/Current_Website/pull/896) | |
+| NOISS | [#902](https://github.com/ZTL-ARTCC/Current_Website/pull/902) | |
 
 **Deploy Notes**
 
 **New Features in Deploy**
+* Adds Discord event role management
 
 **Bug Fixes in Deploy**
+* Fixes a typo in the user profile tooltips
 
 **Dependencies Updated**
 * Bump axios from 1.13.2 to 1.15.0
