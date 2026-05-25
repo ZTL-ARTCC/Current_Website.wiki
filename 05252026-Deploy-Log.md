@@ -1,17 +1,18 @@
 # 05/25/2026 Deploy Log
-_Deploy Tag:_ `vX.X.X`
+_Deploy Tag:_ `v2026.05.25-1`
 
 **Stories Deployed**
 | Story        | PR        | Toggle |
 | ------------ | --------- | ------ |
 | NOISS | [#909](https://github.com/ZTL-ARTCC/Current_Website/pull/909) | |
 | NOISS | [#913](https://github.com/ZTL-ARTCC/Current_Website/pull/913) | |
-| [#StoryNumber](https://github.com/ZTL-ARTCC/Current_Website/issues/StoryNumber) | [#PRNumber](https://github.com/ZTL-ARTCC/Current_Website/pull/PRNumber) | `toggle_name` |
+| NOISS | [#916](https://github.com/ZTL-ARTCC/Current_Website/pull/916) | |
 
 **Deploy Notes**
 
 **New Features in Deploy**
 * Moodle roster integrations
+* Adds API ratelimit protection
 
 **Bug Fixes in Deploy**
 
