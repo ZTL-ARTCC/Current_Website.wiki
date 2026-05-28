@@ -4,11 +4,12 @@ _Deploy Tag:_ `vX.X.X`
 **Stories Deployed**
 | Story        | PR        | Toggle |
 | ------------ | --------- | ------ |
-| [#StoryNumber](https://github.com/ZTL-ARTCC/Current_Website/issues/StoryNumber) | [#PRNumber](https://github.com/ZTL-ARTCC/Current_Website/pull/PRNumber) | `toggle_name` |
+| [#201](https://github.com/ZTL-ARTCC/Current_Website/issues/201) | [#917](https://github.com/ZTL-ARTCC/Current_Website/pull/917), [#815](https://github.com/ZTL-ARTCC/Current_Website/pull/815) |  |
 
 **Deploy Notes**
 
 **New Features in Deploy**
+- Dark mode :tada:
 
 **Bug Fixes in Deploy**
 
