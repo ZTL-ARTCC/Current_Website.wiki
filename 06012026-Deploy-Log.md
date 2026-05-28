@@ -5,11 +5,13 @@ _Deploy Tag:_ `vX.X.X`
 | Story        | PR        | Toggle |
 | ------------ | --------- | ------ |
 | [#201](https://github.com/ZTL-ARTCC/Current_Website/issues/201) | [#917](https://github.com/ZTL-ARTCC/Current_Website/pull/917), [#815](https://github.com/ZTL-ARTCC/Current_Website/pull/815) |  |
+| NOISS | [#915](https://github.com/ZTL-ARTCC/Current_Website/pull/915) |  |
 
 **Deploy Notes**
 
 **New Features in Deploy**
-- Dark mode :tada:
+* Dark mode :tada:
+* Add local day tz offset indicator
 
 **Bug Fixes in Deploy**
 
