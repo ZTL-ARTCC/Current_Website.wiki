@@ -5,6 +5,7 @@ _Deploy Tag:_ `vX.X.X`
 | Story        | PR        | Toggle |
 | ------------ | --------- | ------ |
 | NOISS | [#929](https://github.com/ZTL-ARTCC/Current_Website/pull/929) | |
+| NOISS | [#935](https://github.com/ZTL-ARTCC/Current_Website/pull/935) | |
 | NOISS | [#943](https://github.com/ZTL-ARTCC/Current_Website/pull/943) | |
 | [#StoryNumber](https://github.com/ZTL-ARTCC/Current_Website/issues/StoryNumber) | [#PRNumber](https://github.com/ZTL-ARTCC/Current_Website/pull/PRNumber) | `toggle_name` |
 
@@ -17,3 +18,4 @@ _Deploy Tag:_ `vX.X.X`
 
 **Dependencies Updated**
 * Bump form-data from 4.0.5 to 4.0.6
+* Bump @babel/core from 7.28.6 to 7.29.7
