@@ -1,7 +1,7 @@
 # Deploy Logs 2026
 Deploys occur once a week on Mondays at 07:00 eastern time. Below is a list of logs for each deploy and each log will contain information for each deploy.
 
-* [06/29/2026](https://github.com/ZTL-ARTCC/Current_Website/wiki/06292026-Deploy-Log)
+* [07/27/2026](https://github.com/ZTL-ARTCC/Current_Website/wiki/07272026-Deploy-Log)
 * [06/15/2026](https://github.com/ZTL-ARTCC/Current_Website/wiki/06152026-Deploy-Log)
 * [06/01/2026](https://github.com/ZTL-ARTCC/Current_Website/wiki/06012026-Deploy-Log)
 * [05/25/2026](https://github.com/ZTL-ARTCC/Current_Website/wiki/05252026-Deploy-Log)
