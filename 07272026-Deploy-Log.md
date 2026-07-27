@@ -11,6 +11,7 @@ _Deploy Tag:_ `vX.X.X`
 | NOISS | [#938](https://github.com/ZTL-ARTCC/Current_Website/pull/938) | |
 | NOISS | [#939](https://github.com/ZTL-ARTCC/Current_Website/pull/939) | |
 | NOISS | [#943](https://github.com/ZTL-ARTCC/Current_Website/pull/943) | |
+| NOISS | [#946](https://github.com/ZTL-ARTCC/Current_Website/pull/946) | |
 | [#StoryNumber](https://github.com/ZTL-ARTCC/Current_Website/issues/StoryNumber) | [#PRNumber](https://github.com/ZTL-ARTCC/Current_Website/pull/PRNumber) | `toggle_name` |
 
 **Deploy Notes**
@@ -27,3 +28,4 @@ _Deploy Tag:_ `vX.X.X`
 * Bump js-yaml from 4.1.1 to 4.3.0
 * Bump @sigstore/verify from 3.1.0 to 3.1.1
 * Bump sigstore from 4.1.0 to 4.1.1
+* Bump axios from 1.16.1 to 1.18.0
