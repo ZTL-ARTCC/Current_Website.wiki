@@ -8,6 +8,7 @@ _Deploy Tag:_ `vX.X.X`
 | NOISS | [#965](https://github.com/ZTL-ARTCC/Current_Website/pull/965) | |
 | NOISS | [#966](https://github.com/ZTL-ARTCC/Current_Website/pull/966) | |
 | NOISS | [#933](https://github.com/ZTL-ARTCC/Current_Website/pull/933) | |
+| NOISS | [#968](https://github.com/ZTL-ARTCC/Current_Website/pull/968) | |
 | [#StoryNumber](https://github.com/ZTL-ARTCC/Current_Website/issues/StoryNumber) | [#PRNumber](https://github.com/ZTL-ARTCC/Current_Website/pull/PRNumber) | `toggle_name` |
 
 **Deploy Notes**
@@ -22,3 +23,4 @@ _Deploy Tag:_ `vX.X.X`
 * Bump fast-uri from 3.1.4 to 3.1.5
 * Bump vite from 5.4.21 to 8.0.0
 * Bump ckeditor to 5@48.3.1
+* Bump league/commonmark from 2.8.2 to 2.9.0
