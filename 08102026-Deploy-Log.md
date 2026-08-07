@@ -7,6 +7,7 @@ _Deploy Tag:_ `vX.X.X`
 | NOISS | [#964](https://github.com/ZTL-ARTCC/Current_Website/pull/964) | |
 | NOISS | [#965](https://github.com/ZTL-ARTCC/Current_Website/pull/965) | |
 | NOISS | [#966](https://github.com/ZTL-ARTCC/Current_Website/pull/966) | |
+| NOISS | [#933](https://github.com/ZTL-ARTCC/Current_Website/pull/933) | |
 | [#StoryNumber](https://github.com/ZTL-ARTCC/Current_Website/issues/StoryNumber) | [#PRNumber](https://github.com/ZTL-ARTCC/Current_Website/pull/PRNumber) | `toggle_name` |
 
 **Deploy Notes**
@@ -19,3 +20,4 @@ _Deploy Tag:_ `vX.X.X`
 * Bump guzzlehttp/guzzle from 7.15.1 to 7.15.2
 * Bump ip-address from 10.1.0 to 10.4.0
 * Bump fast-uri from 3.1.4 to 3.1.5
+* Bump vite from 5.4.21 to 6.4.3
