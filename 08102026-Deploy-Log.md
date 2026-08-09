@@ -9,11 +9,17 @@ _Deploy Tag:_ `vX.X.X`
 | NOISS | [#966](https://github.com/ZTL-ARTCC/Current_Website/pull/966) | |
 | NOISS | [#933](https://github.com/ZTL-ARTCC/Current_Website/pull/933) | |
 | NOISS | [#968](https://github.com/ZTL-ARTCC/Current_Website/pull/968) | |
+| [#942](https://github.com/ZTL-ARTCC/Current_Website/issues/942) | [#962](https://github.com/ZTL-ARTCC/Current_Website/pull/962) | |
+| [#940](https://github.com/ZTL-ARTCC/Current_Website/issues/940) | [#963](https://github.com/ZTL-ARTCC/Current_Website/pull/963) | |
+| [#903](https://github.com/ZTL-ARTCC/Current_Website/issues/903) | [#967](https://github.com/ZTL-ARTCC/Current_Website/pull/967) | |
 | [#StoryNumber](https://github.com/ZTL-ARTCC/Current_Website/issues/StoryNumber) | [#PRNumber](https://github.com/ZTL-ARTCC/Current_Website/pull/PRNumber) | `toggle_name` |
 
 **Deploy Notes**
 
 **New Features in Deploy**
+* Adds trainer total sessions to bar chart
+* Limits controller ability to unregister for an event within 24 hours of start
+* Selectable solo cert duration
 
 **Bug Fixes in Deploy**
 
