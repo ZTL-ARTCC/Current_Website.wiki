@@ -4,6 +4,8 @@ _Deploy Tag:_ `vX.X.X`
 **Stories Deployed**
 | Story        | PR        | Toggle |
 | ------------ | --------- | ------ |
+| NOISS | [#973](https://github.com/ZTL-ARTCC/Current_Website/pull/973) | |
+| NOISS | [#975](https://github.com/ZTL-ARTCC/Current_Website/pull/975) | |
 | [#StoryNumber](https://github.com/ZTL-ARTCC/Current_Website/issues/StoryNumber) | [#PRNumber](https://github.com/ZTL-ARTCC/Current_Website/pull/PRNumber) | `toggle_name` |
 
 **Deploy Notes**
@@ -11,5 +13,7 @@ _Deploy Tag:_ `vX.X.X`
 **New Features in Deploy**
 
 **Bug Fixes in Deploy**
+* Fix event unregister time diff bug
 
 **Dependencies Updated**
+* Bump league/commonmark from 2.9.0 to 2.10.0
