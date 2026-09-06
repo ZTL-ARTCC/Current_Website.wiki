@@ -9,11 +9,13 @@ _Deploy Tag:_ `vX.X.X`
 | NOISS | [#976](https://github.com/ZTL-ARTCC/Current_Website/pull/976) | |
 | NOISS | [#977](https://github.com/ZTL-ARTCC/Current_Website/pull/977) | |
 | [#971](https://github.com/ZTL-ARTCC/Current_Website/issues/971) | [#979](https://github.com/ZTL-ARTCC/Current_Website/pull/979) | |
+| [#969](https://github.com/ZTL-ARTCC/Current_Website/issues/969) | [#980](https://github.com/ZTL-ARTCC/Current_Website/pull/980) | |
 | [#StoryNumber](https://github.com/ZTL-ARTCC/Current_Website/issues/StoryNumber) | [#PRNumber](https://github.com/ZTL-ARTCC/Current_Website/pull/PRNumber) | `toggle_name` |
 
 **Deploy Notes**
 
 **New Features in Deploy**
+* OTS discord integration
 
 **Bug Fixes in Deploy**
 * Fix event unregister time diff bug
