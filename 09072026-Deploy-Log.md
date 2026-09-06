@@ -8,6 +8,7 @@ _Deploy Tag:_ `vX.X.X`
 | NOISS | [#975](https://github.com/ZTL-ARTCC/Current_Website/pull/975) | |
 | NOISS | [#976](https://github.com/ZTL-ARTCC/Current_Website/pull/976) | |
 | NOISS | [#977](https://github.com/ZTL-ARTCC/Current_Website/pull/977) | |
+| [#971](https://github.com/ZTL-ARTCC/Current_Website/issues/971) | [#979](https://github.com/ZTL-ARTCC/Current_Website/pull/979) | |
 | [#StoryNumber](https://github.com/ZTL-ARTCC/Current_Website/issues/StoryNumber) | [#PRNumber](https://github.com/ZTL-ARTCC/Current_Website/pull/PRNumber) | `toggle_name` |
 
 **Deploy Notes**
@@ -16,6 +17,7 @@ _Deploy Tag:_ `vX.X.X`
 
 **Bug Fixes in Deploy**
 * Fix event unregister time diff bug
+* Update roster Moodle sync
 
 **Dependencies Updated**
 * Bump league/commonmark from 2.9.0 to 2.10.0
