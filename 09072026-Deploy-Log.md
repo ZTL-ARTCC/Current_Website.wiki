@@ -15,6 +15,7 @@ _Deploy Tag:_ `v2026.09.07-1`
 | NOISS | [#981](https://github.com/ZTL-ARTCC/Current_Website/pull/981) | |
 
 **Deploy Notes**
+* Add Discord integration variables to .env
 
 **New Features in Deploy**
 * OTS discord integration
