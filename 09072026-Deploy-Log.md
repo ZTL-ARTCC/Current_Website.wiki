@@ -10,7 +10,9 @@ _Deploy Tag:_ `vX.X.X`
 | NOISS | [#977](https://github.com/ZTL-ARTCC/Current_Website/pull/977) | |
 | [#971](https://github.com/ZTL-ARTCC/Current_Website/issues/971) | [#979](https://github.com/ZTL-ARTCC/Current_Website/pull/979) | |
 | [#969](https://github.com/ZTL-ARTCC/Current_Website/issues/969) | [#980](https://github.com/ZTL-ARTCC/Current_Website/pull/980) | |
-| [#StoryNumber](https://github.com/ZTL-ARTCC/Current_Website/issues/StoryNumber) | [#PRNumber](https://github.com/ZTL-ARTCC/Current_Website/pull/PRNumber) | `toggle_name` |
+| [#944](https://github.com/ZTL-ARTCC/Current_Website/issues/944) | [#961](https://github.com/ZTL-ARTCC/Current_Website/pull/961) | |
+| [#889](https://github.com/ZTL-ARTCC/Current_Website/issues/889) | [#972](https://github.com/ZTL-ARTCC/Current_Website/pull/972) | |
+| NOISS | [#981](https://github.com/ZTL-ARTCC/Current_Website/pull/981) | |
 
 **Deploy Notes**
 
@@ -20,6 +22,9 @@ _Deploy Tag:_ `vX.X.X`
 **Bug Fixes in Deploy**
 * Fix event unregister time diff bug
 * Update roster Moodle sync
+* Sync user session to roster (prevents stuck session after roster removal)
+* Prevent back button cache in tickets
+* Fix language code
 
 **Dependencies Updated**
 * Bump league/commonmark from 2.9.0 to 2.10.0
