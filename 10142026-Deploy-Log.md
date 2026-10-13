@@ -22,4 +22,6 @@ _Deploy Tag:_ `vX.X.X`
 
 **Dependencies Updated**
 * Bump axios from 1.19.0 to 1.20.0
-* Bump league/commonmark from 2.10.1 to 2.10.3- #989
+* Bump league/commonmark from 2.10.1 to 2.10.3
+* Bump source-map-js from 1.2.1 to 1.2.2
+* Bump brace-expansion from 5.0.9 to 5.0.12
