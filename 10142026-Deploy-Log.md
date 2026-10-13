@@ -8,6 +8,7 @@ _Deploy Tag:_ `vX.X.X`
 | NOISS | [#988](https://github.com/ZTL-ARTCC/Current_Website/pull/988) | |
 | NOISS | [#989](https://github.com/ZTL-ARTCC/Current_Website/pull/989) | |
 | NOISS | [#990](https://github.com/ZTL-ARTCC/Current_Website/pull/990) | |
+| NOISS | [#992](https://github.com/ZTL-ARTCC/Current_Website/pull/992) | |
 | NOISS | [#993](https://github.com/ZTL-ARTCC/Current_Website/pull/993) | |
 | NOISS | [#994](https://github.com/ZTL-ARTCC/Current_Website/pull/994) | |
 | NOISS | [#995](https://github.com/ZTL-ARTCC/Current_Website/pull/995) | |
@@ -21,6 +22,7 @@ _Deploy Tag:_ `vX.X.X`
 
 **Bug Fixes in Deploy**
 * Fix scheduled command errors
+* Fix Moodle stale linked OAUTH2 records
 
 **Dependencies Updated**
 * Bump axios from 1.19.0 to 1.20.0
