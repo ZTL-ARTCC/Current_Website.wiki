@@ -4,12 +4,22 @@ _Deploy Tag:_ `vX.X.X`
 **Stories Deployed**
 | Story        | PR        | Toggle |
 | ------------ | --------- | ------ |
+| NOISS | [#987](https://github.com/ZTL-ARTCC/Current_Website/pull/987) | |
+| NOISS | [#988](https://github.com/ZTL-ARTCC/Current_Website/pull/988) | |
+| NOISS | [#989](https://github.com/ZTL-ARTCC/Current_Website/pull/989) | |
+| NOISS | [#990](https://github.com/ZTL-ARTCC/Current_Website/pull/990) | |
+| NOISS | [#993](https://github.com/ZTL-ARTCC/Current_Website/pull/993) | |
 | [#StoryNumber](https://github.com/ZTL-ARTCC/Current_Website/issues/StoryNumber) | [#PRNumber](https://github.com/ZTL-ARTCC/Current_Website/pull/PRNumber) | `toggle_name` |
 
 **Deploy Notes**
 
 **New Features in Deploy**
+* Add AUO to the facility list
+* Adds embed route for privacy policy
 
 **Bug Fixes in Deploy**
+* Fix scheduled command errors
 
 **Dependencies Updated**
+* Bump axios from 1.19.0 to 1.20.0
+* Bump league/commonmark from 2.10.1 to 2.10.3- #989
