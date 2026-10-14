@@ -14,6 +14,7 @@ _Deploy Tag:_ `v2026.10.14-1`
 | NOISS | [#995](https://github.com/ZTL-ARTCC/Current_Website/pull/995) | |
 
 **Deploy Notes**
+* Update the Privacy Policy link in the Moodle admin settings: https://learn.ztlartcc.org/admin/settings.php?section=policysettings
 
 **New Features in Deploy**
 * Add AUO to the facility list
