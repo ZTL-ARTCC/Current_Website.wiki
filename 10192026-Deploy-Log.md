@@ -10,6 +10,7 @@ _Deploy Tag:_ `vX.X.X`
 | NOISS | [#996](https://github.com/ZTL-ARTCC/Current_Website/pull/996) | |
 
 **Deploy Notes**
+* Run TrainingSeeder after deployment to load current training order
 
 **New Features in Deploy**
 * Create student profile view/refactor ticket browser
