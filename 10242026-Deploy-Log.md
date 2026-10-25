@@ -25,4 +25,4 @@ _Deploy Tag:_ `v2026.10.25-1`
 **Dependencies Updated**
 * Bump follow-redirects from 1.16.0 to 1.16.1
 * Bump vite from 8.2.0 to 8.3.4
-* 
+* Bump fast-uri from 3.1.7 to 3.1.9
