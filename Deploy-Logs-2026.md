@@ -1,6 +1,7 @@
 # Deploy Logs 2026
 Deploys occur once a week on Mondays at 07:00 eastern time. Below is a list of logs for each deploy and each log will contain information for each deploy.
 
+* [10/24/2026](https://github.com/ZTL-ARTCC/Current_Website/wiki/10242026-Speci-Deploy-Log) Training Ticket Backend Refactor
 * [10/24/2026](https://github.com/ZTL-ARTCC/Current_Website/wiki/10242026-Deploy-Log)
 * [10/14/2026](https://github.com/ZTL-ARTCC/Current_Website/wiki/10142026-Deploy-Log)
 * [09/21/2026](https://github.com/ZTL-ARTCC/Current_Website/wiki/09212026-Deploy-Log)
