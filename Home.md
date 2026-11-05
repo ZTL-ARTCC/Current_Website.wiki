@@ -2,9 +2,9 @@
 [https://ztlartcc.org](https://ztlartcc.org)
 
 ## Current Web Team
-[Kyle Porter](kporter@ztlartcc.org) - Webmaster  
+[Tyler Donia](tyler.donia@vatusa.net) - Webmaster  
+[Kyle Porter](kporter@ztlartcc.org) - Assistant Webmaster  
 [Ian Cowan](icowan@ztlartcc.org) - Assistant Webmaster  
-[Tyler Donia](null) - Assistant Webmaster  
 [Evan Kim](null) - Developer  
 [Vincent Lauro](null) - Developer  
 [Ford Grable](null) - Developer
