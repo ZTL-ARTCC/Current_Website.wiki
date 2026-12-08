@@ -1,10 +1,9 @@
 # 12/08/2026 Deploy Log
-_Deploy Tag:_ `vX.X.X`
+_Deploy Tag:_ `v2026.12.08-1`
 
 **Stories Deployed**
 | Story        | PR        | Toggle |
 | ------------ | --------- | ------ |
-| [#StoryNumber](https://github.com/ZTL-ARTCC/Current_Website/issues/StoryNumber) | [#PRNumber](https://github.com/ZTL-ARTCC/Current_Website/pull/PRNumber) | `toggle_name` |
 | -- | [#1009](https://github.com/ZTL-ARTCC/Current_Website/pull/1009) | -- |
 | -- | [#1001](https://github.com/ZTL-ARTCC/Current_Website/pull/1001) | -- |
 | -- | [#1006](https://github.com/ZTL-ARTCC/Current_Website/pull/1006) | -- |
